@@ -1,0 +1,1410 @@
+Contract,TechSupport,OnlineSecurity,customerID,Churn_Probability,Risk_Level,Recommendation
+Month-to-month,No,No,0295-PPHDO,0.8733071237705995,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,1069-XAIEM,0.8724706299562509,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,5178-LMXOP,0.8723216289959237,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,0970-ETWGE,0.8672474147335943,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,3722-WPXTK,0.8668269039212337,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,6230-BSUXY,0.8661409462879638,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,9248-OJYKK,0.8654774033161279,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,2609-IAICY,0.8645601877006449,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,4415-IJZTP,0.863528496438607,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,2545-EBUPK,0.8633239530127375,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,1143-NMNQJ,0.8632922271625789,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,9057-SIHCH,0.8632212901044192,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,2202-CUYXZ,0.8628413321399997,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,2514-GINMM,0.8626830059607705,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,2034-GDRCN,0.861196325124045,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,4927-WWOOZ,0.8604936597564209,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,8375-DKEBR,0.8602635395527757,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,6023-YEBUP,0.8594735522025726,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,5542-TBBWB,0.8593463239372927,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,5376-DEQCP,0.8593463239372927,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,9804-ICWBG,0.8593463239372927,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,3244-DCJWY,0.8593463239372927,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,4750-ZRXIU,0.8585193599424485,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,1820-TQVEV,0.8580431222366828,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,8593-WHYHV,0.8567917844344008,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,4713-LZDRV,0.8567797763273984,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,2865-TCHJW,0.8566734428716366,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,9611-CTWIH,0.856391732053756,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,8161-QYMTT,0.855983920587353,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,1628-BIZYP,0.8557412268814295,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,9878-TNQGW,0.8556632433013776,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,6630-UJZMY,0.8554223932145423,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,7409-KIUTL,0.8550453851923798,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,8739-XNIKG,0.8544061957516835,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,8380-PEFPE,0.8541281695768969,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,3716-BDVDB,0.8541002218356475,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,8884-ADFVN,0.8529465375687196,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,6861-XWTWQ,0.8529465375687196,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,7817-BOQPW,0.8522548132202598,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,7180-PISOG,0.8510614647395555,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,4115-NZRKS,0.8504797362388195,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,4806-KEXQR,0.850048663318795,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,1853-UDXBW,0.8493889233783368,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,3422-LYEPQ,0.8493889233783368,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,6969-MVBAI,0.8492745901729153,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,5196-SGOAK,0.8490071804156564,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,4342-HENTK,0.8482200073207706,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,8622-ZLFKO,0.8479173563099236,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,6979-ZNSFF,0.847755718775337,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,8775-ERLNB,0.847451355248352,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,8752-STIVR,0.8473396457343553,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,9717-QEBGU,0.8473027917052876,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,3721-CNEYS,0.8473027917052876,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,8258-GSTJK,0.8469477269154833,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,2867-UIMSS,0.8468438366411077,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,1320-HTRDR,0.846545904378058,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,4090-KPJIP,0.846545904378058,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,2959-MJHIC,0.8462565009011719,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,8443-ZRDBZ,0.8460305113000003,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,5159-YFPKQ,0.8457656412068987,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,8083-YTZES,0.844998820037962,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,7249-WBIYX,0.844498411913727,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,0679-IDSTG,0.8442404713351992,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,6372-RFVNS,0.8441489283365868,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,4587-VVTOX,0.8441419838321014,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,3519-ZKXGG,0.8439156752047786,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,6077-BDPXA,0.843220874495632,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,3707-GNWHM,0.8430778510467313,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,4229-CZMLL,0.8429971278004276,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,1400-MMYXY,0.8429030744615423,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,3750-CKVKH,0.842288288923642,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,7209-JCUDS,0.841293000978864,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,9334-GWGOW,0.840345355910281,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,2077-MPJQO,0.840345355910281,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,1448-PWKYE,0.8400607006406997,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,0004-TLHLJ,0.8385096480246009,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,2761-OCIAX,0.8375649174731363,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,7005-CCBKV,0.8374294878543453,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,6910-HADCM,0.8373147743158179,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,0235-KGSLC,0.8369911725407924,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,0390-DCFDQ,0.8367659344704131,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,3006-XIMLN,0.8366716252308309,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,6047-YHPVI,0.8365207947366666,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,9940-RHLFB,0.8362830830537797,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,2737-YNGYW,0.8362113865131967,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,6000-APYLU,0.8359959810982953,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,3030-YDNRM,0.8359643683519328,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,3199-XGZCY,0.8359643683519328,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,5186-SAMNZ,0.8355293036916546,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,7130-VTEWQ,0.8354330682569701,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,9507-EXLTT,0.8349969620095632,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,1475-VWVDO,0.834841678671596,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,7363-QTBIW,0.8345448969807873,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,1077-HUUJM,0.8343052479364793,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,6857-VWJDT,0.8328315213189945,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,8541-QVFKM,0.8325940374044031,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,7198-GLXTC,0.832490986467376,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,7235-NXZCP,0.8319613223123228,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,5167-ZFFMM,0.8306892629382233,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,8821-XNHVZ,0.8306643712103319,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,2254-DLXRI,0.8300943826277042,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,6856-RAURS,0.8297567638914672,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,7354-OIJLX,0.8293996472163424,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,5698-BQJOH,0.829332154060898,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,0685-MLYYM,0.8285688331220519,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,5442-BHQNG,0.8276516175065689,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,0655-RBDUG,0.826250434957808,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,1016-DJTSV,0.8251722408522475,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,1980-KXVPM,0.8240363404753408,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,8361-LTMKD,0.822880020769237,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,3908-BLSYF,0.8211795175769337,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,2027-FECZV,0.8205441947386235,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,2482-CZGBB,0.820479329225543,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,6376-GAHQE,0.8202623322931555,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,8873-GLDMH,0.8202342909785691,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,5419-CONWX,0.8201477164827499,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,5357-TZHPP,0.8185466697208712,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,4029-HPFVY,0.8181339237393174,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,0506-LVNGN,0.8163818149991054,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,4983-CCWMC,0.8153448986149489,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,4445-ZJNMU,0.8149992871918365,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,5052-PNLOS,0.8147973167819926,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,8699-ASUFO,0.814707765460085,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,7912-SYRQT,0.8146217179068852,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,6705-LXORM,0.8144549339288215,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,3338-CVVEH,0.8141398531359916,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,9840-DVNDC,0.8140436591238723,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,9576-ANLXO,0.8134899145699326,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,8132-YPVBX,0.8132880265983192,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,0330-IVZHA,0.8115682587459452,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,0923-PNFUB,0.8109924679300495,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,0958-YHXGP,0.8098650574287818,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,0432-CAJZV,0.8098392273087626,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,0258-NOKBL,0.8079098068793068,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,9747-DDZOS,0.8068054826461198,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,6328-ZPBGN,0.8062505025810697,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,7571-YXDAD,0.8056767944152284,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,3717-OEAUQ,0.8052975665156368,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,8676-TRMJS,0.8052114000214806,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,6137-NICCO,0.8044074886326423,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,3585-ISXZP,0.8040416537758712,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,1867-BDVFH,0.8037058590104017,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,2919-HBCJO,0.803481789653364,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,7495-OOKFY,0.802272461155809,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,2754-XBHTB,0.8016500115238854,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,4512-ZUIYL,0.8007113583292872,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,6166-ILMNY,0.8007113583292872,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,6680-WKXRZ,0.800625191835131,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,4706-AXVKM,0.7991965700241335,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,0581-BXBUB,0.7965981445477958,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,6175-IRFIT,0.7957332721371867,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,7928-VJYAB,0.7956556900227537,High Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,7218-HKQFK,0.7955365629350495,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,7410-YTJIK,0.7942424578016873,High Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,1731-TVIUK,0.7938693288982199,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,3966-HRMZA,0.7924387401404144,High Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,8266-VBFQL,0.7910819460896387,High Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,2754-SDJRD,0.7901166069160505,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,3320-VEOYC,0.7853099588057251,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,2501-XWWTZ,0.784803700367394,High Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,7952-OBOYL,0.7834521891108297,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,2187-PKZAY,0.783027202331461,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,9221-OTIVJ,0.7767233654028551,High Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,0876-WDUUZ,0.7762522885986433,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,8245-UMPYT,0.7731829759540997,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,9685-WKZGT,0.7723993312935024,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,9389-ACWBI,0.7704365934377373,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,5228-EXCET,0.768099355818616,High Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,9741-YLNTD,0.7675776984664773,High Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,3292-PBZEJ,0.7671538851547152,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,4631-OACRM,0.7662960613701286,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,1379-FRVEB,0.7656213023034734,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,7603-USHJS,0.7649943692834142,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,0841-NULXI,0.7643649702282945,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,7861-UVUFT,0.7638722236755338,High Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,1522-VVDMG,0.7632711386099217,High Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,7181-BQYBV,0.7625214250968299,High Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,6034-YMTOB,0.7623408414616653,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,2845-HSJCY,0.7615891850606485,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,3677-IYRBF,0.760757201744194,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,1768-ZAIFU,0.7595121488549118,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,5501-TVMGM,0.7589625569112668,High Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,5022-JNQEQ,0.7586905944133504,High Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,9643-AVVWI,0.7578421612988362,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,5382-SOYZL,0.7566002481553398,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,6608-QQLVK,0.7563280578543039,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,4301-VVZKA,0.7548656819047708,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,5628-FCGYG,0.7541467147590497,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,8445-DNBAE,0.7536752944473474,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,2057-ZBLPD,0.7530635699258661,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,3365-SAIGS,0.7523641409940338,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,2485-ITVKB,0.7522117925547249,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,8080-DDEMJ,0.7471196687261455,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,4706-DGAHW,0.7471196687261455,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,6319-IEJWJ,0.7459686486785208,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,4283-FUTGF,0.745428961671835,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,8903-XEBGX,0.7452083020924277,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,7273-TEFQD,0.7449520908987399,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,9054-FOWNV,0.744555034854617,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,3063-QFSZL,0.744298221817578,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,2985-FMWYF,0.7439896354063198,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,1024-GUALD,0.7430957272640658,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,6892-XPFPU,0.7427117020427807,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,0616-ATFGB,0.7426695666000556,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,4317-VTEOA,0.7426507597703873,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,2495-INZWQ,0.7424971994651943,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,3877-JRJIP,0.7417648167519155,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,1942-OQFRW,0.7413524013384553,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,9752-ZNQUT,0.7394070653770677,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,8739-WWKDU,0.7366837609478464,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,7587-RZNME,0.7358776755249646,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,5480-HPRRX,0.7357669939582281,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,0322-CHQRU,0.7354507280119914,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,0023-XUOPT,0.7353834241943512,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,4735-ASGMA,0.7345246769187479,High Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,2694-CIUMO,0.7339778594235095,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,2386-LAHRK,0.7336410825612306,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,8650-RHRKE,0.7334686279092815,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,1092-GANHU,0.7334545087050277,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,6507-ZJSUR,0.7327511740024559,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,1112-CUNAO,0.7320141832346246,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,4237-RLAQD,0.7319126755594259,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,7663-RGWBC,0.7319126755594259,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,5133-POWUA,0.7319126755594259,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,1902-XBTFB,0.7318647193477531,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,4873-ILOLJ,0.7317663751522919,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,7278-CKDNC,0.7304572765345101,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,0988-JRWWP,0.7301960648555523,High Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,0388-EOPEX,0.7299770858398936,High Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,1658-TJVOA,0.7297632698227277,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,5692-FPTAH,0.7294587890858092,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,9779-DPNEJ,0.7292077879329198,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,8993-PHFWD,0.728896118848529,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,3334-CTHOL,0.7286287223858686,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,8280-MQRQN,0.7271123373687503,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,0871-URUWO,0.7265106183334534,High Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,5339-PXDVH,0.726235901046638,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,4547-LYTDD,0.7260563033673877,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,9638-JIQYA,0.7256439861904666,High Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,2325-NBPZG,0.7250379384986229,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,1302-UHBDD,0.7250074368550965,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,7534-BFESC,0.7224877962466235,High Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,4919-IKATY,0.721478784198927,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,3891-PUQOD,0.7199338206990425,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,9907-SWKKF,0.7196912179056071,High Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,8778-LMWTJ,0.7186629847540449,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,8397-MVTAZ,0.7184641728809005,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,9227-LUNBG,0.7184421966068864,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,3858-VOBET,0.718415288480693,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,1471-GIQKQ,0.7183271346306475,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,6712-OAWRH,0.7181367256322754,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,7018-WBJNK,0.7176881805270888,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,4208-UFFGW,0.7171716839686906,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,1894-IGFSG,0.7169764256779813,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,6543-XRMYR,0.7168721180965315,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,8393-DLHGA,0.7168279151342127,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,4817-VYYWS,0.716409391738678,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,6557-BZXLQ,0.7162265457657334,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,0576-WNXXC,0.7161399185075474,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,6899-PPEEA,0.7157890711322321,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,7855-DIWPO,0.7150687309827055,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,2955-BJZHG,0.7147483613648045,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,6158-HDPXZ,0.7137163029945733,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,6338-AVWCY,0.7136920529610559,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,7054-LGEQW,0.7135648606284749,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,2672-OJQZP,0.7135648606284749,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,0524-IAVZO,0.7135269971684286,High Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,5760-FXFVO,0.7130016348993837,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,8709-KRDVL,0.7126812038895305,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,1751-NCDLI,0.7121845045099044,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,4686-UXDML,0.7118889145338667,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,5103-MHMHY,0.7117580306832746,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,3672-YITQD,0.7117471466538109,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,1895-QTKDO,0.7115973694276767,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,5226-NOZFC,0.7106340597434402,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,9992-UJOEL,0.7098355155477711,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,2439-LYPMQ,0.7089591128424648,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,9279-CJEOJ,0.7088539803168046,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,7029-RPUAV,0.707520829859715,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,2860-RANUS,0.7073652227458949,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,5650-YLIBA,0.7067643865130018,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,8696-JKZNU,0.706632269141778,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,4223-WOZCM,0.70546004194439,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,1335-NTIUC,0.7051751857228389,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,5380-WJKOV,0.7049547236894337,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,4846-WHAFZ,0.7047295587516191,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,9866-QEVEE,0.7032994391496633,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,4647-MUZON,0.7032061054467083,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,9465-RWMXL,0.7029294398490441,High Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,1319-YLZJG,0.7026891585293606,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,8818-DOPVL,0.7024942772901871,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,4412-YLTKF,0.7020734786953643,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,7250-EQKIY,0.7019963146219106,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,2480-SQIOB,0.7017552439787719,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,9050-QLROH,0.7014995444714412,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,2277-VWCNI,0.7011682233588012,High Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,3627-FHKBK,0.7008373377795095,High Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,9692-TUSXH,0.7004935273704528,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,8938-UMKPI,0.7000754110953622,High Risk,Offer a long-term contract discount
+Month-to-month,No,No,8621-MNIHH,0.6996875190282857,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,6048-QBXKL,0.6993520880656711,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,1236-WFCDV,0.6991506459770442,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,9283-LZQOH,0.6985588311692092,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,6304-IJFSQ,0.6978581119374105,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,5759-RCVCB,0.6975244395432929,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,6821-BUXUX,0.6973518427189243,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,5351-QESIO,0.6962097806922047,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,1989-PRJHP,0.6960982249786203,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,8714-EUHJO,0.694927250526895,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,2025-JKFWI,0.6946968370790912,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,7404-JLKQG,0.6943188172047425,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,6542-LWGXJ,0.6942597841187244,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,0899-LIIBW,0.6941458874534205,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,6402-EJMWF,0.6938441097438964,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,8212-DJRCH,0.6926351244415223,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,8601-QACRS,0.6925301442865295,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,6080-TCMYC,0.692417071362608,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,7503-QQRVF,0.6923964356528264,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,5016-IBERQ,0.6896595272581559,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,9450-TRJUU,0.6896125490103776,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,9167-APMXZ,0.6894959040424294,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,1452-KIOVK,0.6890127021639886,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,5651-YLPRD,0.6888602377581892,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,2911-WDXMV,0.6881783751602667,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,5144-TVGLP,0.6871997102032174,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,6317-YPKDH,0.6870032366189588,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,0256-LTHVJ,0.6866403310291299,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,6022-UGGSO,0.6865213394547409,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,7460-ITWWP,0.6864464708293022,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,0682-USIXD,0.6861940575695309,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,0581-MDMPW,0.6853013477403502,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,5606-AMZBO,0.6850660675908792,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,4360-PNRQB,0.6836847527580734,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,8805-JNRAZ,0.6810025145786966,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,6651-AZVTJ,0.678184502357234,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,2070-FNEXE,0.6759336267844516,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,4818-QIUFN,0.6748624500851034,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,8914-RBTSB,0.6746361239982641,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,3374-LXDEV,0.6733431412564923,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,2800-QQUSO,0.6731699486239657,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,2665-NPTGL,0.673084892932662,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,7579-OOPEC,0.6725848879668048,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,8849-AYPTR,0.6719081799719737,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,Yes,9851-KIELU,0.6713772348422314,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,0096-BXERS,0.6711741947563644,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,4570-QHXHL,0.6710336388421138,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,2309-OSFEU,0.6708371089936859,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,7056-IMHCC,0.6706811463057104,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,0376-YMCJC,0.6697649190288226,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,9944-AEXBM,0.6670121437363504,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,9512-UIBFX,0.6669118913473626,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,3540-RZJYU,0.6662931954652592,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,4658-HCOHW,0.6661756666119701,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,7748-UMTRK,0.6660439675471976,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,3312-UUMZW,0.6647085826066017,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,0599-XNYDO,0.6646378744994585,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,7529-ZDFXI,0.6629399238378747,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,8785-CJSHH,0.6627188182938943,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,8058-DMYRU,0.6626289637361138,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,5889-JTMUL,0.6622638466979286,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,8160-HOWOX,0.6622158691822034,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,0778-NELLA,0.6618969960081642,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,1809-DMJHQ,0.6613886520351062,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,1035-IPQPU,0.6609552734672779,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,6729-GDNGC,0.660047077253529,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,5373-SFODM,0.6596774884361111,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,2108-YKQTY,0.6584816411532938,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,0082-OQIQY,0.6584405286319877,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,5419-KLXBN,0.6574572457278713,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,2178-PMGCJ,0.6571828850757597,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,2041-JIJCI,0.6565532749401365,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,6227-HWPWX,0.6565159937956275,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,2203-GHNWN,0.6560388325264604,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,0963-ZBDRN,0.6559188095197946,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,5301-GAUUY,0.6544579821687817,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,2720-FVBQP,0.6544533762031267,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,9112-WSNPU,0.6543526394940352,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,3094-JOJAI,0.6533423645043922,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,6481-ESCNL,0.6523506093063974,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,6377-WHAOX,0.6523112431825576,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,7881-EVUAD,0.6519500790682896,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,9286-DOJGF,0.6513191715145267,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,7504-UWHNB,0.6511170969477587,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,1965-DDBWU,0.6500605754296196,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,4678-DVQEO,0.6499195114611951,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,1536-HBSWP,0.6499195114611951,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,6543-CPZMK,0.6497370765539314,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,0410-IPFTY,0.6496712852250894,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,8378-LKJAF,0.6494135996742071,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,9369-XFEHK,0.6493872112697425,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,6661-HBGWL,0.6490511746837682,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,5934-TSSAU,0.6483392544918783,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,4947-DSMXK,0.6468799857209349,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,5609-IMCGG,0.6467523792720256,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,0310-MVLET,0.6466736620437666,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,3658-KIBGF,0.6458566739449784,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,1346-UFHAX,0.6455713534968797,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,3524-WQDSG,0.6450420945938349,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,2606-RMDHZ,0.6449093409720849,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,3018-TFTSU,0.6433375200332324,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,4154-AQUGT,0.643209070619902,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,8059-UDZFY,0.6415440932899014,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,4840-ORQXB,0.6413494877271966,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,9508-ILZDG,0.6397711678477307,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,4829-AUOAX,0.639707468923118,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,0952-KMEEH,0.6391496353383652,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,4526-ZJJTM,0.6386888489068361,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,9420-LOJKX,0.638670243835187,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,4067-HLYQI,0.6386621109987257,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,9819-FBNSV,0.6366286693350289,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,9812-GHVRI,0.6355900886142556,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,4248-QPAVC,0.6352231878152936,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,8988-ECPJR,0.6348632765548977,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,0531-ZZJWQ,0.6345219454775708,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,6825-UYPFK,0.6342053185471909,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,2101-RANCD,0.634110088080409,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,1833-TCXKK,0.6335133934559799,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,6711-VTNRE,0.6326064313205597,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,2960-NKRSO,0.632331498551292,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,5461-QKNTN,0.630810034134075,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,9327-QSDED,0.6287847711290047,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,4660-IRIBM,0.6287307946054491,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,3312-ZWLGF,0.6285600713233832,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,6331-LWDTQ,0.6265808947720657,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,9048-JVYVF,0.6265082823197676,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,8757-TFHHJ,0.6260730778529863,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,9767-FFLEM,0.6257492353369933,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,3923-CSIHK,0.6246134657272823,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,8455-HIRAQ,0.6241039502423048,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,2227-JRSJX,0.6237968126919549,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,1550-LOAHA,0.6220758938927099,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,9572-WUKSB,0.6209217893944283,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,0365-GXEZS,0.6181570744913206,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,7181-OQCUT,0.6180275432962687,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,Yes,2604-IJPDU,0.6160391539422999,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,7623-TRNQN,0.6145683897908637,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,0265-PSUAE,0.6138593352258408,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,Yes,5129-JLPIS,0.6119908305847784,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,5331-RGMTT,0.6118432973674249,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,6284-AHOOQ,0.6109469381434863,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,7129-ACFOG,0.6104100185054897,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,9661-MHUMO,0.6097828539966687,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,1436-ZMJAN,0.6090411044572794,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,5207-PLSTK,0.6076453702606978,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,5281-BUZGT,0.6072462810121905,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,Yes,7277-OZCGZ,0.6070178935717196,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,6173-GOLSU,0.6069125650877045,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,8728-SKJLR,0.6054177119509326,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,2452-KDRRH,0.6048593714409951,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,3237-AJGEH,0.604467672775944,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,6834-NXDCA,0.6035402186913478,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,2391-SOORI,0.6035126418648268,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,Yes,9927-DSWDF,0.6022218653748422,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,4256-ZWTZI,0.6020081129439899,Medium Risk,Offer a long-term contract discount
+One year,No,No,9979-RGMZT,0.6010472770636395,Medium Risk,Offer technical support assistance
+Month-to-month,Yes,No,7851-FLGGQ,0.5994659940350011,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,0015-UOCOJ,0.5988294266692922,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,9537-VHDTA,0.5987908723959174,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,6257-RJOHI,0.597838931646353,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,2782-LFZVW,0.5972232687737784,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,5213-TWWJU,0.5965761291036537,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,2277-DJJDL,0.5939002111735604,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,1816-FLZDK,0.5910138495238486,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,9576-SYUHJ,0.5906533902850087,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,2139-FQHLM,0.5888304159267176,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,2386-OWURY,0.5888054121937316,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,4468-YDOVK,0.5882589524393156,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,1587-FKLZB,0.5882391176370821,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,3466-RITXD,0.587757719462606,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,0979-PHULV,0.5877412521191687,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,3207-OYBWH,0.5876729495078881,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,3173-NVMPX,0.5874517671260755,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,5136-GFPMB,0.5864511719783628,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,1575-KRZZE,0.5860528953189322,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,0742-MOABM,0.5848928211853033,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,0913-XWSCN,0.5826217586355192,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,7055-HNEOJ,0.5824741806602003,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,3780-YVMFA,0.5809148263843266,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,Yes,9732-KPKBW,0.5807353831970091,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,1541-ETJZO,0.5794964647868074,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,0749-IRGQE,0.5782346233335592,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,7251-XFOIL,0.5775833549091758,Medium Risk,Offer a long-term contract discount
+One year,Yes,No,3932-CMDTD,0.5775282249554404,Medium Risk,Offer an online security package
+Month-to-month,Yes,No,5600-PDUJF,0.5775160171474534,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,0013-MHZWF,0.5762775412671446,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,Yes,3569-EDBPQ,0.5760979927132703,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,1205-WNWPJ,0.5759843816774949,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,0430-IHCDJ,0.5739533657461844,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,8450-JOVAH,0.5731311376736133,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,4581-LNWUM,0.5721609515545957,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,7669-LCRSD,0.5720991168663984,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,6710-HSJRD,0.5717947509631922,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,6845-RGTYS,0.5712030160720152,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,7054-ENNGU,0.5706139724417328,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,9089-UOWJG,0.5697999958560647,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,Yes,3197-ARFOY,0.5696477948888423,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,4993-JCRGJ,0.5695787389250426,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,7279-BUYWN,0.5692205832785169,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,2190-BCXEC,0.5669374470381175,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,3604-WLABM,0.5662945511981734,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,6769-DYBQN,0.5661631699571725,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,9079-YEXQJ,0.5637186615721377,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,4760-THGOT,0.5626784431466,Medium Risk,Offer a long-term contract discount
+One year,No,Yes,3587-PMCOY,0.5614527536736892,Medium Risk,Offer technical support assistance
+Month-to-month,No,Yes,0730-KOAVE,0.5602043919548484,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,4690-LLKUA,0.5577535213197478,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,1310-QRITU,0.5535311907621558,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,9544-PYPSJ,0.5521381688976046,Medium Risk,Offer a long-term contract discount
+One year,No,No,2988-PLAHS,0.5515896116851375,Medium Risk,Offer technical support assistance
+Month-to-month,Yes,Yes,4329-YPDDQ,0.55079136186705,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,3787-TRIAL,0.5500682754749764,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,2587-EKXTS,0.5497594737976804,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,Yes,4323-SADQS,0.5470507699770525,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,2669-QVCRG,0.5454725419460005,Medium Risk,Offer a long-term contract discount
+Month-to-month,No internet service,No internet service,1240-KNSEZ,0.543772527537995,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,9710-ZUSHQ,0.542774272589511,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,5949-EBSQK,0.5424493111690206,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,9842-EFSYY,0.5422546695215535,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,9701-CDXHR,0.5413320722412528,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,Yes,6234-PFPXL,0.5411049366898779,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,4226-KKDON,0.541014431419459,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,7470-MCQTK,0.5401120990694346,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,7957-RYHQD,0.5391702692561471,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,9700-ISPUP,0.5388783434097918,Medium Risk,Offer a long-term contract discount
+Month-to-month,No internet service,No internet service,2369-FEVNO,0.5378861178660088,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,1465-LNTLJ,0.5374236841053509,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,5575-TPIZQ,0.5364401756318106,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,2971-SGAFL,0.5362759759787076,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,7876-BEUTG,0.5337468504218945,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,8158-WPEZG,0.5336600536266044,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,1559-DTODC,0.5332105010876247,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,4190-MFLUW,0.5332057413153385,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,6713-OKOMC,0.5327662518336461,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,1848-LBZHY,0.5323536386344052,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,Yes,1169-WCVAK,0.5320063427430268,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,4640-UHDOS,0.5315378921440724,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,Yes,4724-WXVWF,0.5299617463786999,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,7398-LXGYX,0.5293473831714762,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,Yes,3594-KADLU,0.5290506259279938,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,Yes,9822-WMWVG,0.5274575801661772,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,0823-HSCDJ,0.5242162406045598,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,2478-EEWWM,0.5232910921289828,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,6483-OATDN,0.5225718969167413,Medium Risk,Offer a long-term contract discount
+Month-to-month,No internet service,No internet service,1622-HSHSF,0.5216092063597277,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,9278-VZKCD,0.5193494946725657,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,9481-SFCQY,0.5192365487405807,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,5402-HTOTQ,0.5190601198414634,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,2828-SLQPF,0.5187989089414549,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,3331-HQDTW,0.5185890037677999,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,4983-CLMLV,0.5183590670600645,Medium Risk,Offer a long-term contract discount
+Month-to-month,No internet service,No internet service,2955-PSXOE,0.517163605604392,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,4819-HJPIW,0.5166725755380785,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,1261-FWTTE,0.5152459871209595,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,9163-GHAYE,0.5151174724098652,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,6898-MDLZW,0.5149014378432678,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,6128-AQBMT,0.5145598618432827,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,0668-OGMHD,0.5145563625502101,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,0486-HECZI,0.5128322864832601,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,6704-UTUKK,0.5111375218812853,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,Yes,5630-AHZIL,0.5108247246605625,Medium Risk,Offer a long-term contract discount
+Month-to-month,No internet service,No internet service,6286-SUUWT,0.5106312549071075,Medium Risk,Offer a long-term contract discount
+Month-to-month,No internet service,No internet service,8749-CLJXC,0.5106312549071075,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,1100-DDVRV,0.5105717187151473,Medium Risk,Offer a long-term contract discount
+Month-to-month,No internet service,No internet service,1493-AMTIE,0.5105041762840226,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,2770-NSVDG,0.5082551100810262,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,6497-TILVL,0.5081710765528017,Medium Risk,Offer a long-term contract discount
+Month-to-month,No internet service,No internet service,6654-QGBZZ,0.5069040729815372,Medium Risk,Offer a long-term contract discount
+Month-to-month,No internet service,No internet service,4667-OHGKG,0.5067529271757314,Medium Risk,Offer a long-term contract discount
+One year,Yes,No,5828-AVIPD,0.5066491887281047,Medium Risk,Offer an online security package
+Month-to-month,No internet service,No internet service,4892-VLANZ,0.5065207135702664,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,0365-TRTPY,0.5056542215059812,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,7733-UDMTP,0.5054765312225392,Medium Risk,Offer a long-term contract discount
+Month-to-month,No internet service,No internet service,3930-ZGWVE,0.5045684946119859,Medium Risk,Offer a long-term contract discount
+Month-to-month,No internet service,No internet service,7239-HZZCX,0.5045684946119859,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,3948-FVVRP,0.5035948496477254,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,7410-KTVFV,0.5035245891938736,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,Yes,0870-VEMYL,0.5033799397657274,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,4695-VADHF,0.5013289812608894,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,6429-SHBCB,0.5004825251045424,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,9820-RMCQV,0.499938562502775,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,2279-AXJJK,0.4998838031774352,Medium Risk,Offer a long-term contract discount
+Month-to-month,No internet service,No internet service,1963-VAUKV,0.4992362242681829,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,6854-EXGSF,0.4981895838873698,Medium Risk,Offer a long-term contract discount
+One year,No,No,1956-YIFGE,0.4963425619008406,Medium Risk,Offer technical support assistance
+Month-to-month,No internet service,No internet service,8620-RJPZN,0.4958674624947825,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,3982-XWFZQ,0.4955709192975972,Medium Risk,Offer a long-term contract discount
+One year,No,No,3069-SSVSN,0.49333958630526387,Medium Risk,Offer technical support assistance
+Month-to-month,No,No,9381-NDKME,0.4927961768722111,Medium Risk,Offer a long-term contract discount
+Month-to-month,No internet service,No internet service,9629-NHXFW,0.49129206518011637,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,5438-QMDDL,0.49094169018229905,Medium Risk,Offer a long-term contract discount
+Month-to-month,No internet service,No internet service,9962-BFPDU,0.4881017912344672,Medium Risk,Offer a long-term contract discount
+One year,No,No,4619-EVPHY,0.4878594097021957,Medium Risk,Offer technical support assistance
+Month-to-month,No internet service,No internet service,3976-NLDEZ,0.4870299032763047,Medium Risk,Offer a long-term contract discount
+Month-to-month,No internet service,No internet service,4013-GUXND,0.4870299032763047,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,Yes,5186-EJEGL,0.4867918294901098,Medium Risk,Offer a long-term contract discount
+Month-to-month,No internet service,No internet service,5766-ZJYBB,0.4861207094054211,Medium Risk,Offer a long-term contract discount
+One year,No,No,6646-QVXLR,0.48383334708369236,Medium Risk,Offer technical support assistance
+Month-to-month,No internet service,No internet service,4211-MMAZN,0.48289684617468354,Medium Risk,Offer a long-term contract discount
+Month-to-month,No internet service,No internet service,9122-UMROB,0.48289684617468354,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,8930-XOTDP,0.48184677101237994,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,8495-PRWFH,0.4816571326207056,Medium Risk,Offer a long-term contract discount
+Month-to-month,No internet service,No internet service,2668-TZSPS,0.48142832013992015,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,Yes,0363-QJVFX,0.4811028547549783,Medium Risk,Offer a long-term contract discount
+Month-to-month,No internet service,No internet service,1194-SPVSP,0.48022117465451086,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,0058-EVZWM,0.47958153334218695,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,7426-WEIJX,0.47949507969298577,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,Yes,5482-NUPNA,0.4784764839151447,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,4402-FTBXC,0.4781388428910248,Medium Risk,Offer a long-term contract discount
+Month-to-month,No internet service,No internet service,7853-WNZSY,0.47685099300542605,Medium Risk,Offer a long-term contract discount
+Month-to-month,No internet service,No internet service,7893-IXHRQ,0.47536945075173515,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,Yes,4672-FOTSD,0.4739849074897959,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,2087-QAREY,0.4736289422117695,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,1346-PJWTK,0.47357866881517247,Medium Risk,Offer a long-term contract discount
+One year,Yes,No,8985-OOPOS,0.4735665436756711,Medium Risk,Offer an online security package
+One year,No,No,3567-PQTSO,0.47351491310642935,Medium Risk,Offer technical support assistance
+Month-to-month,Yes,Yes,8840-DQLGN,0.4734521478779918,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,5804-HYIEZ,0.4731040271513428,Medium Risk,Offer a long-term contract discount
+One year,No,No,7067-KSAZT,0.47250705803096177,Medium Risk,Offer technical support assistance
+Month-to-month,Yes,No,1074-AMIOH,0.47246391912723673,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,2446-ZKVAF,0.47094377546001864,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,2843-CQMEG,0.4697356190088179,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,2257-BOVXD,0.4697131757236744,Medium Risk,Offer a long-term contract discount
+One year,No,No,4905-JEFDW,0.4682148654235507,Medium Risk,Offer technical support assistance
+Month-to-month,No,Yes,3466-WAESX,0.4672053145089401,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,2195-VVRJF,0.46625741571175694,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,1395-OFUWC,0.46591906304884384,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,Yes,0719-SYFRB,0.4655851134344882,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,6366-XIVKZ,0.4651199488553416,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,6773-LQTVT,0.4649688348139361,Medium Risk,Offer a long-term contract discount
+One year,No,No,4937-QPZPO,0.46455839837444474,Medium Risk,Offer technical support assistance
+Month-to-month,Yes,Yes,0701-TJSEF,0.4641614818699221,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,9103-TCIHJ,0.4607811456404774,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,3639-XJHKQ,0.4605949690932891,Medium Risk,Offer a long-term contract discount
+One year,No,No,2432-TFSMK,0.45643447391997843,Medium Risk,Offer technical support assistance
+One year,No,No,1357-BIJKI,0.45561515917269874,Medium Risk,Offer technical support assistance
+Month-to-month,No internet service,No internet service,3679-XASPY,0.4552501094418529,Medium Risk,Offer a long-term contract discount
+One year,No,No,0327-WFZSY,0.4548956267327309,Medium Risk,Offer technical support assistance
+Month-to-month,No,Yes,1629-DQQVB,0.4547063345264054,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,4003-FUSHP,0.45431061780422644,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,0440-QEXBZ,0.4542744002669221,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,9013-AQORL,0.45311811639615995,Medium Risk,Offer a long-term contract discount
+One year,No,No,0422-UXFAP,0.4530106274288933,Medium Risk,Offer technical support assistance
+Month-to-month,No internet service,No internet service,1015-OWJKI,0.45211492030246136,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,3893-JRNFS,0.4503157321981557,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,3413-CSSTH,0.44919807373214415,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,2250-IVBWA,0.44868496914004974,Medium Risk,Offer a long-term contract discount
+One year,No,No,7919-ZODZZ,0.44798302537139706,Medium Risk,Offer technical support assistance
+One year,No,No,6270-OMFIW,0.4462206418900781,Medium Risk,Offer technical support assistance
+Month-to-month,No internet service,No internet service,3090-QFUVD,0.44550516070246826,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,9097-ZUBYC,0.4453385241350039,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,2294-DMMUS,0.4440656029760634,Medium Risk,Offer a long-term contract discount
+One year,No,Yes,6946-LMSQS,0.4437018774065589,Medium Risk,Offer technical support assistance
+Month-to-month,No internet service,No internet service,6770-XUAGN,0.4434488584036842,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,2778-OCLGR,0.44130411791832175,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,5533-RJFTJ,0.4408104692192978,Medium Risk,Offer a long-term contract discount
+One year,No,No,6874-SGLHU,0.43955575177079453,Medium Risk,Offer technical support assistance
+Month-to-month,No,No,5951-AOFIH,0.4392109956842665,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,9633-DENPU,0.4391248912740813,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,6890-PFRQX,0.43896049623617805,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,4945-RVMTE,0.438633036116132,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,1110-KYLGQ,0.43860879084204063,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,3865-ZYKAD,0.43853703343696765,Medium Risk,Offer a long-term contract discount
+One year,No,No,0431-APWVY,0.4383235669436109,Medium Risk,Offer technical support assistance
+One year,No,No,1217-VASWC,0.43778165384953327,Medium Risk,Offer technical support assistance
+Month-to-month,No internet service,No internet service,8992-CEUEN,0.43704544296668213,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,5155-AZQPB,0.4369952695760299,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,Yes,2522-AHJXR,0.4350668700834786,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,7130-CTCUS,0.43337189899118683,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,5921-NGYRH,0.43326385899844544,Medium Risk,Offer a long-term contract discount
+Month-to-month,No internet service,No internet service,9374-YOLBJ,0.43264142440074443,Medium Risk,Offer a long-term contract discount
+One year,Yes,Yes,2750-BJLSB,0.4314102133742231,Medium Risk,Provide personalized retention offer
+One year,Yes,No,6815-ABQFQ,0.4309949142642238,Medium Risk,Offer an online security package
+Month-to-month,Yes,No,8623-ULFNQ,0.42986032481612474,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,3179-GBRWV,0.428639387014411,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,0997-YTLNY,0.42849232722985947,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,9308-ANMVE,0.42832097920561973,Medium Risk,Offer a long-term contract discount
+One year,No,Yes,3325-FUYCG,0.42774866245931464,Medium Risk,Offer technical support assistance
+Month-to-month,No,Yes,8671-KKKOS,0.42764131435504527,Medium Risk,Offer a long-term contract discount
+One year,Yes,No,7251-LJBQN,0.42753787378350716,Medium Risk,Offer an online security package
+Month-to-month,No internet service,No internet service,2700-LUEVA,0.42692307340054453,Medium Risk,Offer a long-term contract discount
+One year,Yes,No,6664-FPDAC,0.42656286815269295,Medium Risk,Offer an online security package
+Month-to-month,No,No,3794-NFNCH,0.4248859846439542,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,4524-QCSSM,0.4245174857514109,Medium Risk,Offer a long-term contract discount
+One year,No,No,1370-GGAWX,0.42437657194613093,Medium Risk,Offer technical support assistance
+Month-to-month,No,No,4353-HYOJD,0.42369850247268187,Medium Risk,Offer a long-term contract discount
+One year,Yes,No,6559-RAKOZ,0.41956990341284994,Medium Risk,Offer an online security package
+One year,No,No,7124-UGSUR,0.4193790721929575,Medium Risk,Offer technical support assistance
+One year,No,No,4753-PADAS,0.4189042342670854,Medium Risk,Offer technical support assistance
+One year,Yes,No,1360-JYXKQ,0.41551758036213327,Medium Risk,Offer an online security package
+One year,No,Yes,8033-VCZGH,0.41540532083031956,Medium Risk,Offer technical support assistance
+Month-to-month,Yes,No,5136-RGMZO,0.41465996978813435,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,No,0257-KXZGU,0.4144577284359757,Medium Risk,Offer a long-term contract discount
+Month-to-month,No internet service,No internet service,2692-PFYTJ,0.4140070176843845,Medium Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,0733-VUNUW,0.4136043923862186,Medium Risk,Offer a long-term contract discount
+Month-to-month,Yes,Yes,6473-ULUHT,0.4133330105414847,Medium Risk,Offer a long-term contract discount
+One year,No,No,0516-OOHAR,0.4132429377377454,Medium Risk,Offer technical support assistance
+Month-to-month,Yes,No,9115-YQHGA,0.41055889857400873,Medium Risk,Offer a long-term contract discount
+One year,No,Yes,7629-WIXZF,0.41039262204336424,Medium Risk,Offer technical support assistance
+Month-to-month,Yes,No,3780-DDGSE,0.410379974606817,Medium Risk,Offer a long-term contract discount
+One year,Yes,No,1174-FGIFN,0.40866422855786205,Medium Risk,Offer an online security package
+One year,No,No,4184-VODJZ,0.40733864238789247,Medium Risk,Offer technical support assistance
+One year,No,No,2480-EJWYP,0.4072542154958715,Medium Risk,Offer technical support assistance
+One year,No,No,1470-PSXNM,0.40686513153969045,Medium Risk,Offer technical support assistance
+One year,Yes,No,9254-RBFON,0.4053071460138237,Medium Risk,Offer an online security package
+Month-to-month,Yes,No,5949-HGVJL,0.40345945083594303,Medium Risk,Offer a long-term contract discount
+One year,No,Yes,0471-ARVMX,0.40277081590067687,Medium Risk,Offer technical support assistance
+One year,No,No,5198-EFNBM,0.40261578821401445,Medium Risk,Offer technical support assistance
+One year,No,No,3339-EAQNV,0.4017148966168864,Medium Risk,Offer technical support assistance
+One year,Yes,No,9844-FELAJ,0.4013050023636053,Medium Risk,Offer an online security package
+Month-to-month,No internet service,No internet service,1051-GEJLJ,0.4003341864231,Medium Risk,Offer a long-term contract discount
+One year,No,Yes,2924-KHUVI,0.40021835497012553,Medium Risk,Offer technical support assistance
+One year,No,No,2293-IJWPS,0.3986846389099588,Low Risk,Offer technical support assistance
+Month-to-month,No,Yes,0289-IVARM,0.39851728159580035,Low Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,1852-XEMDW,0.39679927835120254,Low Risk,Offer a long-term contract discount
+One year,No,No,0048-LUMLS,0.39450918892678927,Low Risk,Offer technical support assistance
+Month-to-month,Yes,No,4701-MLJPN,0.39378206151127093,Low Risk,Offer a long-term contract discount
+One year,No,Yes,6284-KMNUF,0.3915932335718336,Low Risk,Offer technical support assistance
+One year,Yes,No,7134-MJPDY,0.3910849978275656,Low Risk,Offer an online security package
+One year,Yes,No,9033-EOXWV,0.39107662892090755,Low Risk,Offer an online security package
+Month-to-month,No,Yes,1530-ZTDOZ,0.391005122791437,Low Risk,Offer a long-term contract discount
+One year,Yes,No,2995-UPRYS,0.3898416618851465,Low Risk,Offer an online security package
+Month-to-month,Yes,No,2091-MJTFX,0.3896128230850265,Low Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,8741-LQOBK,0.3894987797529743,Low Risk,Offer a long-term contract discount
+Month-to-month,Yes,Yes,9143-CANJF,0.389215497560163,Low Risk,Offer a long-term contract discount
+One year,No,Yes,2252-JHJGE,0.38914240583048854,Low Risk,Offer technical support assistance
+One year,Yes,No,5440-VHLUL,0.387524697507049,Low Risk,Offer an online security package
+Month-to-month,No,Yes,0447-BEMNG,0.38735155504788055,Low Risk,Offer a long-term contract discount
+Month-to-month,Yes,Yes,7395-XWZOY,0.38648837691922644,Low Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,9931-KGHOA,0.3863023833907954,Low Risk,Offer a long-term contract discount
+Month-to-month,Yes,Yes,7803-XOCCZ,0.384039540610222,Low Risk,Offer a long-term contract discount
+Month-to-month,No,Yes,8400-WZICQ,0.3835772791731621,Low Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,2155-AMQRX,0.38344017774911593,Low Risk,Offer a long-term contract discount
+One year,No,Yes,3756-VNWDH,0.38288638993579993,Low Risk,Offer technical support assistance
+One year,No,Yes,0959-WHOKV,0.3824283874850177,Low Risk,Offer technical support assistance
+One year,No,No,3313-QKNKB,0.3811362151075851,Low Risk,Offer technical support assistance
+Month-to-month,No,Yes,1097-FSPVW,0.379900461598934,Low Risk,Offer a long-term contract discount
+One year,No,No,9139-WQQDY,0.37743957172233605,Low Risk,Offer technical support assistance
+One year,Yes,No,1360-XFJMR,0.375781385795125,Low Risk,Offer an online security package
+Month-to-month,No,Yes,6682-QJDGB,0.3754496327759514,Low Risk,Offer a long-term contract discount
+Month-to-month,Yes,Yes,7789-CRUVC,0.37444021490135787,Low Risk,Offer a long-term contract discount
+One year,No,No,2748-MYRVK,0.37431797237402237,Low Risk,Offer technical support assistance
+One year,No,Yes,3858-XHYJO,0.37403818464301286,Low Risk,Offer technical support assistance
+One year,Yes,Yes,4332-MUOEZ,0.37390649142744325,Low Risk,Provide personalized retention offer
+One year,No,No,9138-EFSMO,0.37186190530168767,Low Risk,Offer technical support assistance
+One year,No,No,3523-QRQLL,0.3713076037086161,Low Risk,Offer technical support assistance
+One year,No,Yes,6777-TGHTM,0.3699725886922273,Low Risk,Offer technical support assistance
+Month-to-month,No,Yes,5236-XMZJY,0.3683979058950706,Low Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,3896-RCYYE,0.3680011425781069,Low Risk,Offer a long-term contract discount
+One year,No,Yes,4377-VDHYI,0.36556462894955105,Low Risk,Offer technical support assistance
+Month-to-month,No,Yes,8401-EMUWF,0.3655547787756516,Low Risk,Offer a long-term contract discount
+One year,No,Yes,5469-CTCWN,0.3653877188468981,Low Risk,Offer technical support assistance
+Month-to-month,No,Yes,6075-QMNRR,0.3652616992445581,Low Risk,Offer a long-term contract discount
+One year,No,Yes,5014-WUQMG,0.3644169903586601,Low Risk,Offer technical support assistance
+Two year,No,No,6583-SZVGP,0.3641918048431354,Low Risk,Offer technical support assistance
+Month-to-month,Yes,Yes,4489-SNOJF,0.3638957836833862,Low Risk,Offer a long-term contract discount
+One year,No,No,1707-HABPF,0.36351513091582,Low Risk,Offer technical support assistance
+One year,No,Yes,6421-SZVEM,0.36295590299267055,Low Risk,Offer technical support assistance
+One year,Yes,Yes,9909-DFRJA,0.3624943505311974,Low Risk,Provide personalized retention offer
+One year,Yes,Yes,5966-EMAZU,0.36023400963091634,Low Risk,Provide personalized retention offer
+Month-to-month,Yes,Yes,1492-QGCLU,0.3602204596380237,Low Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,4701-AHWMW,0.3590119406758063,Low Risk,Offer a long-term contract discount
+One year,No,Yes,2659-VXMWZ,0.35866855838203615,Low Risk,Offer technical support assistance
+One year,No,Yes,6383-ZTSIW,0.35673129650003277,Low Risk,Offer technical support assistance
+One year,No,No,9107-UKCKY,0.356432486262852,Low Risk,Offer technical support assistance
+One year,Yes,No,8433-WPJTV,0.3560777956705708,Low Risk,Offer an online security package
+One year,No,No,8190-ZTQFB,0.35535674283860835,Low Risk,Offer technical support assistance
+Month-to-month,No,Yes,8582-KRHPJ,0.3553175449456169,Low Risk,Offer a long-term contract discount
+Month-to-month,Yes,Yes,5240-CAOYT,0.3550334702671336,Low Risk,Offer a long-term contract discount
+One year,No,Yes,5140-FOMCQ,0.35499480362317926,Low Risk,Offer technical support assistance
+Month-to-month,Yes,No,1730-VFMWO,0.35462850532063767,Low Risk,Offer a long-term contract discount
+Month-to-month,Yes,Yes,0377-JBKKT,0.35446306997595867,Low Risk,Offer a long-term contract discount
+Month-to-month,Yes,No,2408-PSJVE,0.35437247614977385,Low Risk,Offer a long-term contract discount
+One year,Yes,Yes,2165-VOEGB,0.35354951040556265,Low Risk,Provide personalized retention offer
+One year,No,Yes,8849-GYOKR,0.3514978730830963,Low Risk,Offer technical support assistance
+One year,Yes,No,7750-EYXWZ,0.34987645104210996,Low Risk,Offer an online security package
+One year,Yes,Yes,8166-ORCHU,0.34948296240354965,Low Risk,Provide personalized retention offer
+One year,No,No,9565-JSNFM,0.3490384736643942,Low Risk,Offer technical support assistance
+One year,No,No,0895-LMRSF,0.34827961759413034,Low Risk,Offer technical support assistance
+One year,Yes,No,5081-NWSUP,0.3478094805594869,Low Risk,Offer an online security package
+Month-to-month,Yes,No,9972-NKTFD,0.3477768015258478,Low Risk,Offer a long-term contract discount
+One year,Yes,Yes,2758-RNWXS,0.3474537038171101,Low Risk,Provide personalized retention offer
+One year,No,Yes,6198-PNNSZ,0.3474037931379021,Low Risk,Offer technical support assistance
+One year,Yes,No,9972-VAFJJ,0.3462712361317363,Low Risk,Offer an online security package
+Two year,No,No,0665-XHDJU,0.34574701080054915,Low Risk,Offer technical support assistance
+One year,No,Yes,7879-CGSFV,0.34535438460874746,Low Risk,Offer technical support assistance
+One year,Yes,No,1131-SUEKT,0.3415853992517112,Low Risk,Offer an online security package
+Month-to-month,No internet service,No internet service,6184-DYUOB,0.3403366083394635,Low Risk,Offer a long-term contract discount
+Month-to-month,Yes,Yes,9822-BIIGN,0.3396405784218319,Low Risk,Offer a long-term contract discount
+One year,No,Yes,2969-WGHQO,0.3390055272232526,Low Risk,Offer technical support assistance
+Two year,Yes,No,7572-KPVKK,0.3388376385406614,Low Risk,Offer an online security package
+Month-to-month,No internet service,No internet service,1087-UDSIH,0.3377264500411409,Low Risk,Offer a long-term contract discount
+Two year,Yes,Yes,6733-LRIZX,0.3372852729211208,Low Risk,Provide personalized retention offer
+Month-to-month,No internet service,No internet service,1855-CFULU,0.3353653807950288,Low Risk,Offer a long-term contract discount
+One year,No,No,5473-KHBPS,0.33465838584825464,Low Risk,Offer technical support assistance
+Month-to-month,No internet service,No internet service,3594-IVHJZ,0.33436201409281563,Low Risk,Offer a long-term contract discount
+Two year,No,No,7159-NOKYQ,0.3342538111469465,Low Risk,Offer technical support assistance
+One year,No,No,0484-FFVBJ,0.3335537647901852,Low Risk,Offer technical support assistance
+Month-to-month,Yes,Yes,7233-IOQNP,0.3328079796410901,Low Risk,Offer a long-term contract discount
+Month-to-month,No internet service,No internet service,4693-VWVBO,0.3326770935532391,Low Risk,Offer a long-term contract discount
+Month-to-month,No internet service,No internet service,2839-RFSQE,0.3322362928656524,Low Risk,Offer a long-term contract discount
+One year,Yes,Yes,3680-CTHUH,0.3322054779310693,Low Risk,Provide personalized retention offer
+One year,No,Yes,4075-JFPGR,0.33172191867181217,Low Risk,Offer technical support assistance
+Month-to-month,No internet service,No internet service,7017-VFULY,0.3306917252849758,Low Risk,Offer a long-term contract discount
+One year,No,Yes,4700-UBQMV,0.33059465587026765,Low Risk,Offer technical support assistance
+Month-to-month,No internet service,No internet service,4160-AMJTL,0.3305135924369924,Low Risk,Offer a long-term contract discount
+Month-to-month,No internet service,No internet service,9986-BONCE,0.3299034053327343,Low Risk,Offer a long-term contract discount
+One year,No,No,6968-MHOMU,0.3292594189497852,Low Risk,Offer technical support assistance
+One year,No,No,9040-KZVWO,0.3291242005816468,Low Risk,Offer technical support assistance
+Month-to-month,No internet service,No internet service,0178-CIIKR,0.32657841108938945,Low Risk,Offer a long-term contract discount
+Month-to-month,No internet service,No internet service,0816-TSPHQ,0.3255777303365563,Low Risk,Offer a long-term contract discount
+Month-to-month,No internet service,No internet service,3675-EQOZA,0.32555083059354284,Low Risk,Offer a long-term contract discount
+Month-to-month,No internet service,No internet service,7854-EKTJL,0.3252707370091909,Low Risk,Offer a long-term contract discount
+Month-to-month,No internet service,No internet service,4237-CLSMM,0.3248144326656741,Low Risk,Offer a long-term contract discount
+Month-to-month,Yes,Yes,5018-LXQQG,0.3243027103352995,Low Risk,Offer a long-term contract discount
+One year,No,No,2212-LYASK,0.32399249259281243,Low Risk,Offer technical support assistance
+Two year,No,No,2019-HDCZY,0.3236413683318154,Low Risk,Offer technical support assistance
+One year,No,Yes,5566-SOEZD,0.32353648604877866,Low Risk,Offer technical support assistance
+Two year,Yes,No,4016-BJKTZ,0.3235236180618192,Low Risk,Offer an online security package
+Month-to-month,No internet service,No internet service,4396-KLSEH,0.32318332833790564,Low Risk,Offer a long-term contract discount
+Month-to-month,Yes,Yes,9039-RBEEE,0.3225237049530039,Low Risk,Offer a long-term contract discount
+One year,No,Yes,3324-OIRTO,0.3220322722439273,Low Risk,Offer technical support assistance
+Month-to-month,No internet service,No internet service,6776-TLWOI,0.32068530261420386,Low Risk,Offer a long-term contract discount
+One year,Yes,Yes,1444-VVSGW,0.32021133140569846,Low Risk,Provide personalized retention offer
+Month-to-month,No internet service,No internet service,2308-STERM,0.31854255588056296,Low Risk,Offer a long-term contract discount
+Two year,Yes,No,2001-MCUUW,0.31794806031827916,Low Risk,Offer an online security package
+One year,Yes,No,2972-YDYUW,0.317276353261003,Low Risk,Offer an online security package
+Month-to-month,No,Yes,7520-HQWJU,0.31717414657289494,Low Risk,Offer a long-term contract discount
+One year,Yes,No,0440-UEDAI,0.31662328867192757,Low Risk,Offer an online security package
+Month-to-month,Yes,Yes,0076-LVEPS,0.3151599858259938,Low Risk,Offer a long-term contract discount
+Two year,No,No,2001-EWBQU,0.3139484891123582,Low Risk,Offer technical support assistance
+Month-to-month,No internet service,No internet service,3694-GLTJM,0.31113743323168125,Low Risk,Offer a long-term contract discount
+One year,Yes,Yes,5027-YOCXN,0.3104683967261739,Low Risk,Provide personalized retention offer
+Month-to-month,No internet service,No internet service,0463-WZZKO,0.3104390029870009,Low Risk,Offer a long-term contract discount
+One year,Yes,Yes,5445-PZWGX,0.30851111418200255,Low Risk,Provide personalized retention offer
+One year,No,No,9378-FXTIZ,0.3084610443809859,Low Risk,Offer technical support assistance
+Two year,No,No,5360-LJCNJ,0.3082303091865125,Low Risk,Offer technical support assistance
+Month-to-month,No internet service,No internet service,8713-IGZSO,0.3077603549531216,Low Risk,Offer a long-term contract discount
+Month-to-month,Yes,Yes,4002-BQWPQ,0.307331710441793,Low Risk,Offer a long-term contract discount
+Month-to-month,Yes,Yes,2930-UOTMB,0.3068311413380281,Low Risk,Offer a long-term contract discount
+Month-to-month,No internet service,No internet service,8053-WWDRO,0.3056685623989328,Low Risk,Offer a long-term contract discount
+One year,Yes,No,0297-RBCSG,0.30543052424504125,Low Risk,Offer an online security package
+Two year,Yes,No,4419-UJMUS,0.3049893603215097,Low Risk,Offer an online security package
+Month-to-month,No internet service,No internet service,5850-BDWCY,0.30477887579318513,Low Risk,Offer a long-term contract discount
+Two year,Yes,Yes,2307-FYNNL,0.30472888774170204,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,3729-OWRVL,0.30371529842211414,Low Risk,Provide personalized retention offer
+Month-to-month,No internet service,No internet service,1784-BXEFA,0.3032874437955508,Low Risk,Offer a long-term contract discount
+Month-to-month,No internet service,No internet service,9788-YTFGE,0.30279405726996605,Low Risk,Offer a long-term contract discount
+Month-to-month,No internet service,No internet service,9256-JTBNZ,0.3026867756423658,Low Risk,Offer a long-term contract discount
+One year,No,No,6968-URWQU,0.30198881151670304,Low Risk,Offer technical support assistance
+Month-to-month,No internet service,No internet service,2159-TURXX,0.3010761111352902,Low Risk,Offer a long-term contract discount
+Two year,No,No,9128-CPXKI,0.30020573184554833,Low Risk,Offer technical support assistance
+Month-to-month,No internet service,No internet service,3847-BAERP,0.29797998696021455,Low Risk,Offer a long-term contract discount
+One year,Yes,No,2040-OBMLJ,0.29728077397514857,Low Risk,Offer an online security package
+Month-to-month,Yes,Yes,5061-PBXFW,0.2972644997866971,Low Risk,Offer a long-term contract discount
+Month-to-month,No internet service,No internet service,4541-RMRLG,0.29698476474966834,Low Risk,Offer a long-term contract discount
+One year,No,No,9758-MFWGD,0.2962793816086911,Low Risk,Offer technical support assistance
+One year,No,Yes,0373-AIVNJ,0.2960544045799781,Low Risk,Offer technical support assistance
+Month-to-month,No internet service,No internet service,7764-BDPEE,0.295618403758757,Low Risk,Offer a long-term contract discount
+Month-to-month,No internet service,No internet service,1386-ZIKUV,0.29544350037229383,Low Risk,Offer a long-term contract discount
+Month-to-month,No internet service,No internet service,6164-HXUGH,0.29519042737520923,Low Risk,Offer a long-term contract discount
+One year,Yes,No,8970-ANWXO,0.29413332092770994,Low Risk,Offer an online security package
+Month-to-month,No internet service,No internet service,3077-RSNTJ,0.2936326196379875,Low Risk,Offer a long-term contract discount
+Month-to-month,No internet service,No internet service,1385-TQOZW,0.2934580411724992,Low Risk,Offer a long-term contract discount
+One year,Yes,Yes,9402-ROUMJ,0.29279719936518406,Low Risk,Provide personalized retention offer
+One year,No,No,2746-DIJLO,0.2922603465814088,Low Risk,Offer technical support assistance
+Month-to-month,No internet service,No internet service,9367-TCUYN,0.29206975779218214,Low Risk,Offer a long-term contract discount
+One year,No,No,5446-DKWYW,0.29166012492803883,Low Risk,Offer technical support assistance
+One year,No,Yes,2233-TXSIU,0.29140424949250465,Low Risk,Offer technical support assistance
+Month-to-month,No internet service,No internet service,9025-ZRPVR,0.2911571125834514,Low Risk,Offer a long-term contract discount
+Month-to-month,No internet service,No internet service,6838-HVLXG,0.29072508280108944,Low Risk,Offer a long-term contract discount
+Two year,Yes,No,7666-WKRON,0.2892908574338754,Low Risk,Offer an online security package
+Month-to-month,No internet service,No internet service,7266-GSSJX,0.28893554963712736,Low Risk,Offer a long-term contract discount
+Month-to-month,No internet service,No internet service,6258-NGCNG,0.28756366223924174,Low Risk,Offer a long-term contract discount
+One year,Yes,No,3571-DPYUH,0.2872668737538104,Low Risk,Offer an online security package
+One year,No,No,6933-FHBZC,0.28722076156554427,Low Risk,Offer technical support assistance
+Month-to-month,No internet service,No internet service,4946-EDSEW,0.28719693231840876,Low Risk,Offer a long-term contract discount
+One year,No,Yes,3096-WPXBT,0.2861483611398707,Low Risk,Offer technical support assistance
+Month-to-month,No internet service,No internet service,5863-OOKCL,0.28566527721772766,Low Risk,Offer a long-term contract discount
+One year,Yes,Yes,7654-YWJUF,0.2838634777381212,Low Risk,Provide personalized retention offer
+One year,No,Yes,9480-BQJEI,0.2835085276025179,Low Risk,Offer technical support assistance
+Month-to-month,No internet service,No internet service,7531-GQHME,0.28342983549034234,Low Risk,Offer a long-term contract discount
+One year,Yes,No,4501-UYKBC,0.282884430601861,Low Risk,Offer an online security package
+One year,Yes,Yes,3354-OADJP,0.2825644412493818,Low Risk,Provide personalized retention offer
+Two year,Yes,No,6568-POCUI,0.2818551728255488,Low Risk,Offer an online security package
+Month-to-month,No internet service,No internet service,2428-ZMCTB,0.2815211880532511,Low Risk,Offer a long-term contract discount
+Month-to-month,No internet service,No internet service,8735-NBLWT,0.28149355012540245,Low Risk,Offer a long-term contract discount
+Two year,Yes,No,7036-TYDEC,0.27976426853374264,Low Risk,Offer an online security package
+One year,No,Yes,0516-UXRMT,0.2779575605814979,Low Risk,Offer technical support assistance
+One year,No,No,5062-CJJKH,0.27732908268411594,Low Risk,Offer technical support assistance
+One year,Yes,No,0743-HRVFF,0.2752286706140759,Low Risk,Offer an online security package
+Two year,Yes,Yes,5514-YQENT,0.27512606028182174,Low Risk,Provide personalized retention offer
+One year,No,Yes,6242-SGYTS,0.27400655721078887,Low Risk,Offer technical support assistance
+One year,No,Yes,4223-BKEOR,0.27264152131328506,Low Risk,Offer technical support assistance
+One year,Yes,No,4785-QRJHC,0.27163654117259173,Low Risk,Offer an online security package
+One year,Yes,No,8409-WQJUX,0.27162305966860134,Low Risk,Offer an online security package
+Two year,No,No,4079-VTGLK,0.27093354224529786,Low Risk,Offer technical support assistance
+Two year,Yes,No,6297-NOOPG,0.2690838802828511,Low Risk,Offer an online security package
+One year,No,No,0980-FEXWF,0.26705365856325186,Low Risk,Offer technical support assistance
+One year,Yes,No,4759-PXTAN,0.2669991470191754,Low Risk,Offer an online security package
+Month-to-month,Yes,Yes,6322-HRPFA,0.266992456232292,Low Risk,Offer a long-term contract discount
+Month-to-month,Yes,Yes,1036-GUDCL,0.26683907307590204,Low Risk,Offer a long-term contract discount
+Month-to-month,No internet service,No internet service,3011-WQKSZ,0.26674635645791744,Low Risk,Offer a long-term contract discount
+Two year,Yes,No,7816-VGHTO,0.2665685395914523,Low Risk,Offer an online security package
+Month-to-month,No internet service,No internet service,1218-VKFPE,0.26579070169400754,Low Risk,Offer a long-term contract discount
+One year,Yes,No,0134-XWXCE,0.2640092530652966,Low Risk,Offer an online security package
+One year,No,No,6784-XYJAE,0.26399703664787416,Low Risk,Offer technical support assistance
+Month-to-month,No internet service,No internet service,3181-MIZBN,0.2609330942785702,Low Risk,Offer a long-term contract discount
+Month-to-month,No internet service,No internet service,9364-YKUVW,0.26071108780251856,Low Risk,Offer a long-term contract discount
+Two year,Yes,Yes,6734-FQAJX,0.25945632688438264,Low Risk,Provide personalized retention offer
+Two year,No,No,6900-RBKER,0.25833939661862365,Low Risk,Offer technical support assistance
+Two year,No,Yes,5236-PERKL,0.2577900283512034,Low Risk,Offer technical support assistance
+Month-to-month,Yes,Yes,4981-FLTMF,0.25756888470680367,Low Risk,Offer a long-term contract discount
+Two year,No,No,8089-UZWLX,0.2560287362834992,Low Risk,Offer technical support assistance
+Two year,No,No,6797-LNAQX,0.2559224486962268,Low Risk,Offer technical support assistance
+Two year,Yes,Yes,6993-YCOBK,0.2547257131178277,Low Risk,Provide personalized retention offer
+Two year,No,Yes,9715-WZCLW,0.25471868735630476,Low Risk,Offer technical support assistance
+Two year,Yes,No,2533-QVMSK,0.2542326754561392,Low Risk,Offer an online security package
+One year,No,No,7636-PEPNS,0.25382127071075516,Low Risk,Offer technical support assistance
+Two year,No,Yes,5709-LVOEQ,0.25344748921238336,Low Risk,Offer technical support assistance
+One year,No,Yes,5524-KHNJP,0.25333950685939055,Low Risk,Offer technical support assistance
+One year,Yes,Yes,1729-VLAZJ,0.25111043913377373,Low Risk,Provide personalized retention offer
+Two year,Yes,No,7641-TQFHN,0.25072461502034266,Low Risk,Offer an online security package
+One year,Yes,No,3733-UOCWF,0.2505624277428333,Low Risk,Offer an online security package
+Two year,Yes,Yes,2798-NYLMZ,0.2505034691399205,Low Risk,Provide personalized retention offer
+One year,Yes,No,0983-TATYJ,0.24917002484432682,Low Risk,Offer an online security package
+Month-to-month,No internet service,No internet service,6112-KTHFQ,0.24895227160283692,Low Risk,Offer a long-term contract discount
+Two year,Yes,No,9586-JGQKH,0.24768919303167763,Low Risk,Offer an online security package
+One year,Yes,No,1264-FUHCX,0.2471218457543621,Low Risk,Offer an online security package
+One year,Yes,No,6848-YLDFR,0.246946545832958,Low Risk,Offer an online security package
+Two year,Yes,No,9405-GPBBG,0.24675408301997084,Low Risk,Offer an online security package
+One year,No,Yes,7838-LAZFO,0.24610355020156718,Low Risk,Offer technical support assistance
+One year,Yes,No,0661-KBKPA,0.24604862469626096,Low Risk,Offer an online security package
+Month-to-month,No internet service,No internet service,8457-XIGKN,0.245031429087455,Low Risk,Offer a long-term contract discount
+One year,Yes,No,8646-JCOMS,0.24442857358668377,Low Risk,Offer an online security package
+One year,No,No,9640-ZSLDC,0.24405423533511283,Low Risk,Offer technical support assistance
+One year,No,Yes,5975-BAICR,0.2415404590874028,Low Risk,Offer technical support assistance
+One year,No,No,2511-MORQY,0.24106266636013138,Low Risk,Offer technical support assistance
+One year,Yes,No,1136-XGEQU,0.23957056811997762,Low Risk,Offer an online security package
+One year,Yes,Yes,3594-UVONA,0.23921593557377996,Low Risk,Provide personalized retention offer
+One year,Yes,Yes,0628-CNQRM,0.2387044169366858,Low Risk,Provide personalized retention offer
+Two year,Yes,No,9330-VOFSZ,0.23790662594709155,Low Risk,Offer an online security package
+Two year,No,No,7691-XVTZH,0.23764066161511865,Low Risk,Offer technical support assistance
+One year,No,No,3055-VTCGS,0.23736470318758332,Low Risk,Offer technical support assistance
+One year,Yes,Yes,9357-UJRUN,0.23689683715174506,Low Risk,Provide personalized retention offer
+One year,No,Yes,8034-RYTVV,0.23629408569102178,Low Risk,Offer technical support assistance
+One year,No,Yes,9052-DHNKM,0.2361615686662059,Low Risk,Offer technical support assistance
+One year,Yes,Yes,0725-CXOTM,0.23536767523544275,Low Risk,Provide personalized retention offer
+One year,Yes,Yes,9209-NWPGU,0.2349899099327164,Low Risk,Provide personalized retention offer
+One year,No,Yes,0074-HDKDG,0.2349638176411245,Low Risk,Offer technical support assistance
+One year,Yes,Yes,3229-USWAR,0.2344049107390169,Low Risk,Provide personalized retention offer
+Month-to-month,No internet service,No internet service,5025-GOOKI,0.23437332370696504,Low Risk,Offer a long-term contract discount
+One year,No,Yes,3301-VKTGC,0.23281881288498524,Low Risk,Offer technical support assistance
+One year,No,Yes,7690-KPNCU,0.2321177926938202,Low Risk,Offer technical support assistance
+One year,Yes,No,9289-LBQVU,0.23178353623122164,Low Risk,Offer an online security package
+One year,Yes,No,3926-YZVVX,0.23134706434125024,Low Risk,Offer an online security package
+One year,Yes,No,2877-VDUER,0.23100248096225126,Low Risk,Offer an online security package
+One year,Yes,No,2522-WLNSF,0.2295604472494876,Low Risk,Offer an online security package
+Two year,Yes,No,6766-HFKLA,0.22848694602245476,Low Risk,Offer an online security package
+Two year,Yes,Yes,1150-WFARN,0.2282576591293579,Low Risk,Provide personalized retention offer
+Two year,Yes,No,9412-ARGBX,0.22807933854998055,Low Risk,Offer an online security package
+One year,No,Yes,5297-MDOIR,0.22791014662861875,Low Risk,Offer technical support assistance
+One year,Yes,No,7471-MQPOS,0.22753575703689377,Low Risk,Offer an online security package
+Month-to-month,No internet service,No internet service,2958-NHPPS,0.22743074920221099,Low Risk,Offer a long-term contract discount
+Month-to-month,No internet service,No internet service,5537-UXXVS,0.22668902321073203,Low Risk,Offer a long-term contract discount
+Two year,Yes,Yes,2323-ARSVR,0.22590102090924596,Low Risk,Provide personalized retention offer
+One year,No,Yes,2325-ZUSFD,0.22563076422910888,Low Risk,Offer technical support assistance
+One year,Yes,No,7997-EASSD,0.22511234106685066,Low Risk,Offer an online security package
+Month-to-month,No internet service,No internet service,4830-FAXFM,0.22465870602236135,Low Risk,Offer a long-term contract discount
+Two year,Yes,Yes,3766-EJLFL,0.22423173817613,Low Risk,Provide personalized retention offer
+Two year,No,No,9906-NHHVC,0.2235815381697575,Low Risk,Offer technical support assistance
+Two year,Yes,No,5161-XEUVX,0.22340112131807086,Low Risk,Offer an online security package
+One year,No,Yes,9917-KWRBE,0.223284057227672,Low Risk,Offer technical support assistance
+One year,Yes,Yes,5049-MUBWG,0.2229626036216354,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,8819-ZBYNA,0.2228238315538825,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,6374-NTQLP,0.22175453148612057,Low Risk,Provide personalized retention offer
+Month-to-month,No internet service,No internet service,7010-ZMVBF,0.22124256465142927,Low Risk,Offer a long-term contract discount
+Month-to-month,No internet service,No internet service,3623-FQBOX,0.22117460017316393,Low Risk,Offer a long-term contract discount
+One year,No internet service,No internet service,2923-ARZLG,0.2209721585394648,Low Risk,Provide personalized retention offer
+Month-to-month,No internet service,No internet service,2129-ALKBS,0.22069205075640966,Low Risk,Offer a long-term contract discount
+Two year,Yes,Yes,7663-CUXZB,0.22053268187204078,Low Risk,Provide personalized retention offer
+Two year,No,Yes,4378-MYPGO,0.2185876677234969,Low Risk,Offer technical support assistance
+Two year,No,No,7971-HLVXI,0.21812246887833392,Low Risk,Offer technical support assistance
+One year,No,Yes,9720-JJJOR,0.21792143155211538,Low Risk,Offer technical support assistance
+Two year,No,Yes,0536-ACXIP,0.21753541677425636,Low Risk,Offer technical support assistance
+Two year,No,No,8727-XDPUD,0.2174810501731539,Low Risk,Offer technical support assistance
+One year,Yes,No,7581-EBBOU,0.21746245047718948,Low Risk,Offer an online security package
+One year,No,Yes,3442-ZHHCC,0.21724543288298037,Low Risk,Offer technical support assistance
+Month-to-month,No internet service,No internet service,3530-VWVGU,0.21696510421320508,Low Risk,Offer a long-term contract discount
+One year,Yes,Yes,2541-YGPKE,0.21607609359835409,Low Risk,Provide personalized retention offer
+Two year,No,Yes,7492-TAFJD,0.21551598611962913,Low Risk,Offer technical support assistance
+Two year,Yes,Yes,0868-VJRDR,0.21364528552094023,Low Risk,Provide personalized retention offer
+Two year,No,Yes,1545-JFUML,0.21300662806165727,Low Risk,Offer technical support assistance
+Two year,No,No,7191-ADRGF,0.21264601125462268,Low Risk,Offer technical support assistance
+One year,No,Yes,6061-GWWAV,0.2125209631794293,Low Risk,Offer technical support assistance
+One year,No,Yes,4086-ATNFV,0.21227179433299145,Low Risk,Offer technical support assistance
+One year,No,Yes,5701-GUXDC,0.21191308974736078,Low Risk,Offer technical support assistance
+Two year,No,Yes,2272-WUSPA,0.21121983321287296,Low Risk,Offer technical support assistance
+Month-to-month,No internet service,No internet service,1744-JHKYS,0.21113513654979307,Low Risk,Offer a long-term contract discount
+One year,Yes,Yes,2834-JKOOW,0.209944784704803,Low Risk,Provide personalized retention offer
+One year,Yes,Yes,5753-QQWPW,0.20941953199638122,Low Risk,Provide personalized retention offer
+Two year,Yes,No,4137-JOPHL,0.20915909378177722,Low Risk,Offer an online security package
+Two year,Yes,No,7375-WMVMT,0.20894074743847033,Low Risk,Offer an online security package
+Two year,No,No,1936-CZAKF,0.20878824290919926,Low Risk,Offer technical support assistance
+Two year,Yes,Yes,4627-MIHJH,0.20873786848088025,Low Risk,Provide personalized retention offer
+Month-to-month,No internet service,No internet service,5468-BPMMO,0.20809336319816324,Low Risk,Offer a long-term contract discount
+Two year,Yes,Yes,9866-OCCKE,0.20776747861463826,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,9351-HXDMR,0.20749028785046972,Low Risk,Provide personalized retention offer
+Two year,No,No,6726-NNFWD,0.20664399922616705,Low Risk,Offer technical support assistance
+Two year,Yes,Yes,8591-TKMZH,0.20638433857440674,Low Risk,Provide personalized retention offer
+One year,No,Yes,7032-LMBHI,0.20637062753530205,Low Risk,Offer technical support assistance
+Two year,Yes,Yes,2368-GAKKQ,0.20621808244230003,Low Risk,Provide personalized retention offer
+One year,No,Yes,1265-HVPZB,0.20591628950313878,Low Risk,Offer technical support assistance
+One year,Yes,Yes,6967-PEJLL,0.20582349196873956,Low Risk,Provide personalized retention offer
+Two year,No,No,5671-RQRLP,0.20580233948808657,Low Risk,Offer technical support assistance
+One year,No internet service,No internet service,2239-CFOUJ,0.20558884489679827,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,5271-YNWVR,0.20528855332524418,Low Risk,Provide personalized retention offer
+Month-to-month,No internet service,No internet service,9313-CDOGY,0.20488653430013945,Low Risk,Offer a long-term contract discount
+Two year,Yes,Yes,9070-BCKQP,0.2046195562670725,Low Risk,Provide personalized retention offer
+One year,Yes,Yes,8782-NUUOL,0.20457503133272006,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,0106-UGRDO,0.20321303222776868,Low Risk,Provide personalized retention offer
+One year,Yes,Yes,4973-RLZVI,0.20282609372010063,Low Risk,Provide personalized retention offer
+One year,Yes,Yes,9330-DHBFL,0.20279476734821433,Low Risk,Provide personalized retention offer
+Month-to-month,No internet service,No internet service,2061-VVFST,0.2022344383744711,Low Risk,Offer a long-term contract discount
+Two year,Yes,Yes,5574-NXZIU,0.20208978810596018,Low Risk,Provide personalized retention offer
+One year,Yes,Yes,1929-ZCBHE,0.20172371105732778,Low Risk,Provide personalized retention offer
+One year,Yes,No,5498-IBWPI,0.2017095382337118,Low Risk,Offer an online security package
+Month-to-month,No internet service,No internet service,1038-RQOST,0.20053925110607146,Low Risk,Offer a long-term contract discount
+Month-to-month,No internet service,No internet service,8780-RSYYU,0.19938874372844834,Low Risk,Offer a long-term contract discount
+One year,No,Yes,8777-PVYGU,0.19857350418638628,Low Risk,Offer technical support assistance
+Two year,Yes,No,5696-CEIQJ,0.19856967413732182,Low Risk,Offer an online security package
+Two year,Yes,No,0727-BNRLG,0.1973061075198103,Low Risk,Offer an online security package
+Two year,No,No,9926-PJHDQ,0.19725289709174157,Low Risk,Offer technical support assistance
+One year,No,Yes,5825-XJOCM,0.19616693403069857,Low Risk,Offer technical support assistance
+Month-to-month,No internet service,No internet service,9142-XMYJH,0.19569680445407875,Low Risk,Offer a long-term contract discount
+One year,Yes,Yes,0254-KCJGT,0.1951588248185031,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,0164-APGRB,0.1949224828865903,Low Risk,Provide personalized retention offer
+One year,Yes,Yes,8690-UPCZI,0.19442220701659374,Low Risk,Provide personalized retention offer
+Month-to-month,No internet service,No internet service,9860-LISIZ,0.19413261532179665,Low Risk,Offer a long-term contract discount
+One year,Yes,Yes,8869-TORSS,0.19398685823690123,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,1936-UAFEH,0.19395710793309726,Low Risk,Provide personalized retention offer
+One year,Yes,Yes,5204-HMGYF,0.19207273443062145,Low Risk,Provide personalized retention offer
+One year,No,Yes,9473-CBZOP,0.19114965871904788,Low Risk,Offer technical support assistance
+One year,No,Yes,2188-SXWVT,0.19089447128194184,Low Risk,Offer technical support assistance
+Month-to-month,No internet service,No internet service,2171-UDMFD,0.19068541006959447,Low Risk,Offer a long-term contract discount
+One year,No,Yes,4227-OJHAL,0.19053638778377596,Low Risk,Offer technical support assistance
+One year,Yes,Yes,6461-PPAXN,0.19000944764490474,Low Risk,Provide personalized retention offer
+One year,No,Yes,8570-KLJYJ,0.1899432330950274,Low Risk,Offer technical support assistance
+Month-to-month,No internet service,No internet service,9313-QOLTZ,0.1897760606589886,Low Risk,Offer a long-term contract discount
+Two year,No,No,1525-LNLOJ,0.1887221404258996,Low Risk,Offer technical support assistance
+Month-to-month,No internet service,No internet service,5442-BXVND,0.18835027178113684,Low Risk,Offer a long-term contract discount
+One year,Yes,Yes,9359-UGBTK,0.18832173975284502,Low Risk,Provide personalized retention offer
+Two year,No,No,4751-ERMAN,0.18817850204690167,Low Risk,Offer technical support assistance
+One year,Yes,Yes,7338-ERIVA,0.18814191805640726,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,2967-MXRAV,0.18750237524966074,Low Risk,Provide personalized retention offer
+One year,Yes,Yes,0866-QLSIR,0.18705290819173226,Low Risk,Provide personalized retention offer
+One year,No,Yes,1122-YJBCS,0.18416505028122457,Low Risk,Offer technical support assistance
+One year,Yes,Yes,6194-HBGQN,0.18361662672469972,Low Risk,Provide personalized retention offer
+Two year,No,Yes,0019-EFAEP,0.18361395354197232,Low Risk,Offer technical support assistance
+One year,Yes,No,6872-HXFNF,0.18062220405589405,Low Risk,Offer an online security package
+Two year,Yes,Yes,0056-EPFBG,0.18039515994455557,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,1741-WTPON,0.1795560621654132,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,6445-TNRXS,0.17927357070707944,Low Risk,Provide personalized retention offer
+One year,Yes,Yes,4560-WQAQW,0.1773881157988221,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,0181-RITDD,0.1763988787471504,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,8024-XNAFQ,0.1758314631699573,Low Risk,Provide personalized retention offer
+One year,Yes,Yes,4702-HDRKD,0.17508320927252757,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,6434-TTGJP,0.1738804136456131,Low Risk,Provide personalized retention offer
+One year,Yes,Yes,6685-GBWJZ,0.17351939003741673,Low Risk,Provide personalized retention offer
+Two year,Yes,No,1271-UODNO,0.1726169664695123,Low Risk,Offer an online security package
+One year,No,Yes,5245-VDBUR,0.17149139218895915,Low Risk,Offer technical support assistance
+Two year,No,No,4039-PIMHX,0.17143383476402466,Low Risk,Offer technical support assistance
+One year,Yes,Yes,5820-PTRYM,0.16914728123305733,Low Risk,Provide personalized retention offer
+One year,Yes,Yes,3487-EARAT,0.16908874841664048,Low Risk,Provide personalized retention offer
+One year,Yes,Yes,4877-TSOFF,0.1688115901754476,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,3396-DKDEL,0.16825069457698694,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,4304-TSPVK,0.16721304369300305,Low Risk,Provide personalized retention offer
+Two year,Yes,No,9530-GRMJG,0.16668751979389018,Low Risk,Offer an online security package
+One year,Yes,Yes,0230-UBYPQ,0.1664336192425555,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,8809-XKHMD,0.1662708389499862,Low Risk,Provide personalized retention offer
+Two year,Yes,No,9220-ZNKJI,0.16527817444697374,Low Risk,Offer an online security package
+Two year,Yes,Yes,6519-ZHPXP,0.16478739473176,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,8015-IHCGW,0.16437258355485182,Low Risk,Provide personalized retention offer
+One year,Yes,Yes,3489-VSFRD,0.16427538424913762,Low Risk,Provide personalized retention offer
+One year,Yes,Yes,0121-SNYRK,0.1618819474173614,Low Risk,Provide personalized retention offer
+One year,Yes,Yes,9968-FFVVH,0.16171208811230028,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,9637-CDTKZ,0.16031066485610052,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,6598-RFFVI,0.15971153713410305,Low Risk,Provide personalized retention offer
+One year,No,Yes,6388-TABGU,0.1592508470315918,Low Risk,Offer technical support assistance
+Two year,No,Yes,9777-IQHWP,0.15865402641472867,Low Risk,Offer technical support assistance
+Two year,Yes,Yes,2388-LAESQ,0.15858564583015333,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,8909-BOLNL,0.15843213702589828,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,8915-NNTRC,0.1584114958424291,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,5857-XRECV,0.1579795407889212,Low Risk,Provide personalized retention offer
+One year,Yes,Yes,6332-FBZRI,0.15745747066473487,Low Risk,Provide personalized retention offer
+Two year,Yes,No,1063-DHQJF,0.15740412160387254,Low Risk,Offer an online security package
+Two year,Yes,Yes,9298-WGMRW,0.15719661144638086,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,9867-XOBQA,0.15681122099980477,Low Risk,Provide personalized retention offer
+Two year,No,No,6681-ZSEXG,0.15572663119299635,Low Risk,Offer technical support assistance
+Two year,No internet service,No internet service,3115-CZMZD,0.15257473835797591,Low Risk,Provide personalized retention offer
+One year,Yes,Yes,5170-PTRKA,0.1520296921932414,Low Risk,Provide personalized retention offer
+Two year,Yes,No,4717-GHADL,0.15190079635427256,Low Risk,Offer an online security package
+Two year,Yes,No,2245-ADZFJ,0.15133417996741735,Low Risk,Offer an online security package
+Two year,Yes,No,4500-HKANN,0.15080805823603868,Low Risk,Offer an online security package
+Two year,Yes,Yes,1090-ESELR,0.15074387849564136,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,6919-ELBGL,0.15023156009875208,Low Risk,Provide personalized retention offer
+Two year,Yes,No,4648-YPBTM,0.148588217860327,Low Risk,Offer an online security package
+One year,No internet service,No internet service,2926-JEJJC,0.14798074256912863,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,5619-XZZKR,0.14676968950342728,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,9610-WCESF,0.14630673355637605,Low Risk,Provide personalized retention offer
+One year,Yes,Yes,3161-ONRWK,0.14595418074885252,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,5808-TOTXO,0.14565413928416832,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,7311-MQJCH,0.14552554325800096,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,3831-YCPUO,0.14454002797321655,Low Risk,Provide personalized retention offer
+Two year,No,Yes,9919-FZDED,0.1443091275342322,Low Risk,Offer technical support assistance
+Two year,Yes,No,2676-SSLTO,0.1433872920657909,Low Risk,Offer an online security package
+Two year,Yes,Yes,4376-KFVRS,0.14180423355870458,Low Risk,Provide personalized retention offer
+Two year,Yes,No,1139-WUOAH,0.13963409738274457,Low Risk,Offer an online security package
+Two year,Yes,No,0979-MOZQI,0.13874889080769848,Low Risk,Offer an online security package
+Two year,Yes,Yes,7359-WWYJV,0.13828463689888384,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,7356-AYNJP,0.1376359844910413,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,0017-IUDMW,0.13724081512890834,Low Risk,Provide personalized retention offer
+Two year,Yes,No,6013-BHCAW,0.13696951397665058,Low Risk,Offer an online security package
+Two year,No,Yes,1023-BQXZE,0.136547541604503,Low Risk,Offer technical support assistance
+One year,No internet service,No internet service,4464-JCOLN,0.13476024463032982,Low Risk,Provide personalized retention offer
+Two year,Yes,No,5893-PYOLZ,0.1347566992853548,Low Risk,Offer an online security package
+Two year,Yes,No,0707-HOVVN,0.13385925373544375,Low Risk,Offer an online security package
+Two year,No,Yes,9385-NXKDA,0.13375521911820176,Low Risk,Offer technical support assistance
+Two year,Yes,Yes,2088-IEBAU,0.13044550254707457,Low Risk,Provide personalized retention offer
+Two year,No,Yes,5696-JVVQY,0.12986644845656706,Low Risk,Offer technical support assistance
+Two year,Yes,No,3649-JPUGY,0.12795096654266538,Low Risk,Offer an online security package
+Two year,No,Yes,2987-BJXIK,0.12664654631251898,Low Risk,Offer technical support assistance
+Two year,No,Yes,6064-ZATLR,0.12647566111498276,Low Risk,Offer technical support assistance
+Two year,Yes,Yes,2335-GSODA,0.12444990334805536,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,5702-KVQRD,0.12439977933666561,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,1952-DVVSW,0.12412437865344543,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,7322-OCWHC,0.12382084433116089,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,3750-YHRYO,0.12337808239008567,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,7677-SJJJK,0.12261205502750228,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,7762-ONLJY,0.12077935721658316,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,7279-NMVJC,0.1197799543622442,Low Risk,Provide personalized retention offer
+Two year,Yes,No,0298-XACET,0.1196240633429002,Low Risk,Offer an online security package
+Two year,Yes,No,8390-FESFV,0.11909416351638391,Low Risk,Offer an online security package
+Two year,Yes,Yes,8345-MVDYC,0.11896086554275734,Low Risk,Provide personalized retention offer
+Two year,No,Yes,0379-DJQHR,0.11864196217067931,Low Risk,Offer technical support assistance
+One year,No internet service,No internet service,4537-CIBHB,0.1182567013133049,Low Risk,Provide personalized retention offer
+Two year,Yes,No,4737-HOBAX,0.11757355062699446,Low Risk,Offer an online security package
+Two year,Yes,Yes,9073-ZZIAY,0.11753836738055962,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,9483-GCPWE,0.1168949051442656,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,5318-YKDPV,0.11688221696036719,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,6374-AFWOX,0.11501222187324413,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,7649-PHJVR,0.11439859949841229,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,0513-RBGPE,0.11403319001219209,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,6119-SPUDB,0.11302359047663778,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,9674-EHPPG,0.11294175680805664,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,5751-USDBL,0.11253635668823093,Low Risk,Provide personalized retention offer
+Two year,No,Yes,2824-DXNKN,0.11174435040269247,Low Risk,Offer technical support assistance
+Two year,Yes,No,8181-YHCMF,0.11156706813602246,Low Risk,Offer an online security package
+Two year,Yes,Yes,1716-LSAMB,0.10937799483111928,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,8573-JGCZW,0.1083904496383325,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,2907-ILJBN,0.10835521446872884,Low Risk,Provide personalized retention offer
+Two year,No,Yes,0420-TXVSG,0.10647425504611163,Low Risk,Offer technical support assistance
+Two year,Yes,No,9339-FIIJL,0.10426031030592872,Low Risk,Offer an online security package
+Two year,Yes,No,5329-KRDTM,0.10412574696174336,Low Risk,Offer an online security package
+Two year,Yes,Yes,6203-HBZPA,0.1002295419615774,Low Risk,Provide personalized retention offer
+Two year,Yes,No,6953-PBDIN,0.10018120141321059,Low Risk,Offer an online security package
+One year,No internet service,No internet service,9746-UGFAC,0.09966128255398128,Low Risk,Provide personalized retention offer
+Two year,No,Yes,5181-OABFK,0.0979657182945787,Low Risk,Offer technical support assistance
+Two year,Yes,Yes,4654-ULTTN,0.09599798800738014,Low Risk,Provide personalized retention offer
+Two year,No,Yes,3511-BFTJW,0.09566387448690286,Low Risk,Offer technical support assistance
+Two year,Yes,Yes,1568-BEKZM,0.09536114104029463,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,7061-OVMIM,0.09378528518240994,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,0057-QBUQH,0.09363254014991512,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,0263-FJTQO,0.09332525767257349,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,8626-PTQGE,0.09272533788298588,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,1088-AUUZZ,0.0923833160865245,Low Risk,Provide personalized retention offer
+Two year,No,Yes,3884-UEBXB,0.09225031393126631,Low Risk,Offer technical support assistance
+One year,No internet service,No internet service,1131-ALZWV,0.09178385680346211,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,5505-OVWQW,0.0917696917621954,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,0909-SELIE,0.0915854467801386,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,4359-INNWN,0.09100521851885666,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,6418-HNFED,0.09085385847104296,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,5324-KTGCG,0.09083997340399935,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,2649-HWLYB,0.09008536999042609,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,0307-BCOPK,0.09004866445385087,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,9755-JHNMN,0.08999862459638897,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,2788-CJQAQ,0.08960061931308587,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,3506-OVLKD,0.08944219864352121,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,3251-YMVWZ,0.08931461520221258,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,6814-ZPWFQ,0.08923081655595386,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,8580-QVLOC,0.08836262096734904,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,7560-QJAVJ,0.08795585326661085,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,2812-REYAT,0.08792267162937549,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,8241-JUIQO,0.08781207375333451,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,7401-JIXNM,0.08755047737983312,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,2150-OEGBV,0.0870463935949055,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,7369-TRPFD,0.086892448970402,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,3470-OBUET,0.08656358517714992,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,1133-KXCGE,0.08560728681929167,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,3948-KXDUF,0.08470263365431091,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,3429-IFLEM,0.08447374677107977,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,3200-MNQTF,0.08444449130343873,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,7998-WNZEM,0.08431599417488522,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,5313-FPXWG,0.0843003338731293,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,3795-GWTRD,0.08373424430303862,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,0048-PIHNL,0.08365784790537745,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,0788-DXBFY,0.08343680337012067,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,7649-SIJJF,0.08329575948049044,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,2320-TZRRH,0.08314444473636984,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,3705-PSNGL,0.08306333936893004,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,2954-PIBKO,0.08298561342648605,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,8314-HTWVE,0.0822459286661801,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,0839-JTCUD,0.08223499760922276,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,0052-YNYOT,0.08155182858528302,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,8590-YFFQO,0.08153042854146354,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,2990-IAJSV,0.08077593609059924,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,6164-HAQTX,0.08033912495129888,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,1227-UDMZR,0.08025450119631733,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,9030-QGZNL,0.08003854484870024,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,2332-TODQS,0.07968582976902695,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,4012-YCFAI,0.07957368663681802,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,3967-KXAPS,0.07906773485640085,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,3717-FDJFU,0.07885564789032352,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,3563-SVYLG,0.07855752473416133,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,4940-KHCWD,0.07842315031469928,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,0123-CRBRT,0.07834876204718311,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,6701-YVNQG,0.07831571007272746,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,3508-VLHCZ,0.07829664334832688,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,1459-QNFQT,0.07803146813401753,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,8338-QIUNR,0.07763833073735166,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,6283-GITPX,0.0770063397849672,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,1776-SPBWV,0.07544137458400108,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,5727-MYATE,0.07513393983854494,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,5457-COLHT,0.07511141130846027,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,2885-HIJDH,0.07509231760203057,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,9372-TXXPS,0.07434604298127559,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,8779-YIQQA,0.0742990845113942,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,3125-RAHBV,0.07415412605300224,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,7216-KAOID,0.07413670153104263,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,6823-SIDFQ,0.07371992708301262,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,3812-LRZIR,0.073538472517925,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,5803-NQJZO,0.07340389530475515,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,6288-CHQJB,0.07321189953230525,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,3985-HOYPM,0.07305612628286283,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,8430-TWCBX,0.07262295753122716,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,8619-IJNDK,0.07261817060787261,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,8763-KIAFH,0.07260525764836254,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,5266-PFRQK,0.07242436406174649,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,3400-ESFUW,0.07235550130239612,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,4674-HGNUA,0.07217600271557406,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,8873-TMKGR,0.07143154863885136,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,5774-QPLTF,0.07136236773275653,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,6527-PZFPV,0.07118153540111118,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,6698-OXETB,0.0710456271852438,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,4709-LKHYG,0.0709197217672826,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,7632-YUTXB,0.07089668481102594,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,7337-CINUD,0.07089072734421546,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,9114-DPSIA,0.07051654761531952,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,6096-EGVTU,0.07039411115461575,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,0562-FGDCR,0.07036218702521645,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,7408-OFWXJ,0.07008118874819666,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,4530-NDRKU,0.07003494155056934,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,4121-AGSIN,0.06989249313273879,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,9067-SQTNS,0.06978972001325678,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,1085-LDWAM,0.06965848777819497,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,8717-VCTXJ,0.06961480149632092,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,9534-NSXEM,0.06915739735594509,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,4962-CHQPW,0.06888480949824291,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,6365-HITVU,0.06850137873555477,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,6223-DHJGV,0.06838675274663142,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,1697-LYYYX,0.0682992772783363,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,0301-FIDRB,0.06789967472575936,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,5380-XPJNZ,0.0676607273939102,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,2925-VDZHY,0.06746866730056687,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,9286-BHDQG,0.06745355062271989,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,3913-FCUUW,0.06739697538532016,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,0769-MURVM,0.06701766865318806,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,4302-ZYFEL,0.06699311609632227,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,5924-SNGKP,0.06684431297072549,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,3982-JGSFD,0.06666920410598441,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,5519-TEEUH,0.06561159419352404,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,5057-RKGLH,0.06512705359796268,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,7996-BPXHY,0.06500202892175905,Low Risk,Provide personalized retention offer
+Two year,Yes,Yes,3071-MVJCD,0.0648820356246309,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,9824-QCJPK,0.06419522783645301,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,4955-VCWBI,0.06419057127935339,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,8590-OHDIW,0.06403675191770272,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,6248-BSHKG,0.06356979069993232,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,0608-JDVEC,0.06335993096255095,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,4521-WFJAI,0.06322593933386839,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,0463-TXOAK,0.06254914300270457,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,1494-EJZDW,0.06224084305674109,Low Risk,Provide personalized retention offer
+One year,No internet service,No internet service,5917-RYRMG,0.06143511635366793,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,9108-EQPNQ,0.06134083512502804,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,5063-IUOKK,0.060333633154384066,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,9648-BCHKM,0.05933570657046349,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,4213-HKBJO,0.05868961370429236,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,6080-LNESI,0.05815757470134894,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,8292-ITGYJ,0.056887486247791656,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,4299-OPXEJ,0.05578943727930981,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,4703-MQYKT,0.05547686424193907,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,6292-TOSSS,0.05498916368229331,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,3865-ZFZIB,0.05496737540135018,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,3646-ITDGM,0.0549439296313631,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,5469-NUJUR,0.05163615886552174,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,0164-XAIRP,0.05062482843051077,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,8701-DGLVH,0.05025234379675407,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,3088-FVYWK,0.05001403290164114,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,8219-VYBVI,0.049950933577711965,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,4825-FUREZ,0.049931771850652416,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,2892-GESUL,0.04990201191154013,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,2805-AUFQN,0.049006964740015785,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,9945-PSVIP,0.04870205133297789,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,9814-AOUDH,0.04839734715060528,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,5495-GPSRW,0.04807250317568021,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,1767-CJKBA,0.04740409998686711,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,5334-AFQJB,0.0469055342035357,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,2266-FUBDZ,0.04657753010612851,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,4698-KVLLG,0.04571055574074645,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,0732-OCQOC,0.04530290701939479,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,2263-SFSQZ,0.04522386791024857,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,9588-YRFHY,0.045147445827553326,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,0559-CKHUS,0.04502801308933715,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,3978-YNKDD,0.04501953177965867,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,6349-JDHQP,0.04474641785103521,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,4335-UPJSI,0.0447136527664437,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,2525-GVKQU,0.04457389706278891,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,2616-FLVQC,0.0437776869086956,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,1705-GUHPV,0.04350307401490325,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,3970-XGJDU,0.04348505458168574,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,7157-SMCFK,0.04346998877550182,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,5666-MBJPT,0.04346684944158667,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,4735-BJKOU,0.04255577606892378,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,8207-VVMYB,0.04247432850031026,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,8129-GMVGI,0.04235020532908854,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,6917-FIJHC,0.04218891638959418,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,8532-UEFWH,0.04187579543882698,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,6134-KWTBV,0.041570778865802537,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,1047-RNXZV,0.041567052585229324,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,7515-LODFU,0.04113857947249918,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,3454-JFUBC,0.04093384163256655,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,7167-PCEYD,0.04050730966976543,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,7114-AEOZE,0.04042572965828858,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,4785-FCIFB,0.04030678527536346,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,6625-FLENO,0.04028687207638237,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,7205-BAIAD,0.04016207052065898,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,3027-YNWZU,0.04002121959109475,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,9950-MTGYX,0.039084522528237596,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,4742-TXUEX,0.03812745695814344,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,0625-AFOHS,0.037982415709627945,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,1926-QUZNN,0.037940615126407645,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,6370-ZVHDV,0.03787859091000336,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,2169-RRLFW,0.0378511066336088,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,3967-VQOGC,0.03764603274101264,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,4018-PPNDW,0.037588622294364875,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,3580-GICBM,0.037588622294364875,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,9548-LERKT,0.03747776710757807,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,9365-CSLBQ,0.03727852169102417,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,5296-BFCYD,0.036748994645933675,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,2696-RZVZW,0.036491884358893605,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,7606-BPHHN,0.036333287333420325,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,0397-ZXWQF,0.03610097016937975,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,8173-RXAYP,0.03548612745906014,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,2632-TACXW,0.03512337322602468,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,4312-KFRXN,0.03459682944863399,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,1709-EJDOX,0.03444365705173535,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,2230-XTUWL,0.03444365705173535,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,8347-GDTMP,0.034436547291795454,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,6848-HJTXY,0.034436547291795454,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,2075-PUEPR,0.03429392122209503,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,1574-DYCWE,0.03404934042558048,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,1862-QRWPE,0.03390921027292984,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,1945-XISKS,0.03384056878237094,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,4779-ZGICK,0.033573551413589094,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,7602-DBTOU,0.032984436393599575,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,3910-MRQOY,0.0322063612625178,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,8735-SDUFN,0.03185355180220047,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,8711-LOBKY,0.031746759050811924,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,0040-HALCW,0.031725449861403555,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,6345-FZOQH,0.03150635323427373,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,9430-NKQLY,0.031065047147436256,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,3836-FZSDJ,0.03089854801606305,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,6340-DACFT,0.030793526122286127,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,5845-BZZIB,0.03038821744468789,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,1927-QEWMY,0.030375288000133515,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,7729-XBTWX,0.03010618495512468,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,6169-PPETC,0.029970125533389215,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,9135-HSWOC,0.029886194014086147,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,8028-PNXHQ,0.029571355073727795,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,2346-LOCWC,0.029091249038355266,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,1820-DJFPH,0.028711280716422642,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,7717-BICXI,0.02858123534795108,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,1830-IPXVJ,0.028298437353163296,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,1555-HAPSU,0.028007643387567942,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,0480-KYJVA,0.028007643387567942,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,4821-WQOYN,0.027595653522822956,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,0174-QRVVY,0.02669728909663884,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,2984-RGEYA,0.02659740552453034,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,8165-ZJRNM,0.026223894670753933,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,0402-OAMEN,0.026223894670753933,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,2236-HILPA,0.025805258525029823,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,1166-PQLGG,0.025617548790849334,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,0962-CQPWQ,0.025243082311984882,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,8224-KDLKN,0.02491354037982483,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,4086-WITJG,0.024395106119985077,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,3642-BYHDO,0.023178135462699947,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,1403-GYAFU,0.023070767379197603,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,9537-JALFH,0.023016136840598656,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,4277-BWBML,0.022695587023450217,Low Risk,Provide personalized retention offer
+Two year,No internet service,No internet service,0794-YVSGE,0.021073923390881467,Low Risk,Provide personalized retention offer
