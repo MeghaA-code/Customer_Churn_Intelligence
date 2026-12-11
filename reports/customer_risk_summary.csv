@@ -1,0 +1,4 @@
+risk_level,Customer_Count,Average_Churn_Probability
+High,1487,0.786
+Low,3514,0.183
+Medium,2042,0.558

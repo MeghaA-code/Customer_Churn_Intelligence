@@ -1,7 +1,40 @@
 
+# Python environment
 venv/
 .venv/
-__pycache__/
-*.pyc
-.ipynb_checkpoints/
+env/
+
+# Environment variables and secrets
 .env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Jupyter temporary files
+*.ipynb_checkpoints/
+
+# Editor settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+
+# Raw and processed data
+data/raw/*
+data/processed/*
+
+# Keep folders visible in Git
+!data/raw/.gitkeep
+!data/processed/.gitkeep
